@@ -1,0 +1,8 @@
+# Baihe · 基础版 · Scene data
+
+Use only **train.jsonl** for fitting. **dev.jsonl** selects the epoch. **test.jsonl** measures held-out reference loss. The files modern, other, extra and arcs contain preparation inputs and overlap the splits. Do not concatenate them.
+
+Each JSON line contains a scene ID, user prompt, assistant response, character pair, source category, row index and split. For HF excerpts, span gives the start and exclusive end of the paragraph selection. Row indices start at zero. The system instruction is in engine.py.
+
+* [LightNovel-SFT by hugfaceguy0001](https://huggingface.co/datasets/hugfaceguy0001/LightNovel-SFT/tree/c49f2653237b524114bf4497346af22bb956d7c7) describes the collection as synthetic. Its [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) license and attribution apply to the included excerpt and adapted data. Data contributions in this package are provided under the same license. No endorsement is implied. Row numbers start at zero. Excerpt spans refer to double-newline paragraph boundaries, end excluded. Prompts were rewritten and headings removed. The scenes of type hf-adapted are new AI-written prose developed from selected premise ideas, with characters, conflicts and settings changed.
+* The training split has 20 HF prompt adaptations, 3 edited HF excerpts from rows 425 and 530, 12 AI-written scenes across four connected arcs and 8 additional AI-written scenes. The other HF adaptations form four development and four test records. Consult data/*.jsonl for the exact inputs. Each row has a prompt, a response, a pair of characters, a source, and an ID. The system turn is defined in engine.py.

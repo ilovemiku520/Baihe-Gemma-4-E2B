@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.part
+runtime.zip
+runtime/*.exe
+runtime/*.dll
+runtime/*.md
+runtime/*.txt
+!runtime/LICENSE-llama.cpp.txt
+model/gemma-*.gguf
+tmp/
+trial1-replay/
+trial2/
+data/novels_sft_dataset.jsonl
+.env
+.venv/
+*.toml
