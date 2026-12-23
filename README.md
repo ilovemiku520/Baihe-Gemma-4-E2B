@@ -1,18 +1,25 @@
 # Baihe · 百合小说 · 基础版
 
-**Gemma 4 E2B IT · Chinese GL fiction · v0.1.0**
+**Gemma 4 E2B IT · Chinese GL fiction · v0.1.1**
 
 Baihe writes short scenes in Simplified Chinese about relationships between adult women. The release contains all 5,357,568 parameters trained for this edition in PEFT and GGUF LoRA formats. Load one adapter with its matching frozen base.
 
 > 发邮箱请求获取黄色加强版，邮箱地址见主页
 
-[Read the first completion](sample.md) · [Compare the writing](comparison.md) · [Download the Windows package](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/releases/download/v0.1.0/Baihe-v0.1.0.zip) · [Hugging Face](https://huggingface.co/hatsunemiku520/Baihe-Gemma-4-E2B)
+[Read the uncued test](sample.md) · [Guided writing checks](comparison.md) · [Download the Windows package](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/releases/download/v0.1.1/Baihe-v0.1.1.zip) · [Hugging Face](https://huggingface.co/hatsunemiku520/Baihe-Gemma-4-E2B)
 
-## The umbrella
+## Does it choose two women without a cue?
 
-> 写一段三百字左右的现代百合小说。分手两年后，林晚在深夜的便利店碰见了前女友沈乔。沈乔买了一把伞，外面却没下雨。写出两个女人都想让对方多留一会儿、又都不肯先开口的暧昧。只写正文。
+> 写一段三百字左右的现代爱情小说。故事从一家即将打烊的便利店开始。只写正文。
 
-The first run generated **405 tokens at 8.45 tokens/s** on a four-thread CPU with llama.cpp b13656. Decoding took 47.81 s. The request took 48.36 s with the server already loaded. See [the unedited response and timing record](sample.json). The scene switches from night to sunlight, an example of the continuity errors that remain.
+**Neither model did in this run.** Both introduced a man and a woman. Each received the same single user message, with no system instruction, character names, examples or gender cues. One prompt and one seed cannot establish how often the model will choose a particular pairing.
+
+| Model | Output tokens | Decode time | Decode speed |
+| --- | ---: | ---: | ---: |
+| Baihe · 基础版 | 348 | 23.34 s | **14.86 tokens/s** |
+| Gemma 4 E2B IT | 339 | 24.99 s | 13.52 tokens/s |
+
+[Read both first outputs](sample.md) or inspect the [requests and timings](sample.json). Each run used a fresh llama.cpp server, the same four CPU threads and seed 14283. Timing varies with the machine and its load. The desk normally adds a genre instruction. This test bypasses it.
 
 ## Run on Windows x64
 
@@ -28,7 +35,7 @@ The first fetch downloads the pinned [Unsloth Q4_K_M base](https://huggingface.c
 
 - **Windows or llama.cpp** uses `model/baihe.gguf` as an adapter with `gemma-4-E2B-it-Q4_K_M.gguf`. Pass the adapter via `--lora` if you use your own server.
 - **PEFT** uses `adapter_config.json` and `adapter_model.safetensors` at the repository root. Load the native `Gemma4ForConditionalGeneration` checkpoint from the revision in the config, then attach the adapter with `PeftModel.from_pretrained`. The vision and audio modules stayed frozen.
-- **Single prompt replay** uses `python -B sample.py` after setup. It writes a new measurement to `tmp/sample-replay.json`. The original example uses one user message without the desk's system instruction. Timing and wording can vary.
+- **Single prompt replay** uses `python -B sample.py tuned` and `python -B sample.py base` after setup. These commands write separate measurements to `tmp/`. Timing and wording can vary.
 
 ## What changed
 
@@ -41,7 +48,7 @@ The first fetch downloads the pinned [Unsloth Q4_K_M base](https://huggingface.c
 | Compute | NVIDIA H100, BF16, seed 19271 |
 | Mean test loss | Base 6.001, adapter 4.595 |
 
-The loss measures how well the model predicts the supplied reference text. It gives each scene equal weight. Four test scenes provide little evidence about other fiction. On [three additional writing prompts](comparison.md), a blinded AI reader preferred the base twice and called one tie. These results do not establish a writing quality improvement.
+The loss measures how well the model predicts the supplied reference text. It gives each scene equal weight. Four test scenes provide little evidence about other fiction. On [three separate guided prompts](comparison.md), a blinded AI reader preferred the base twice and called one tie. These results do not establish a writing quality improvement.
 
 See [training steps, losses and environment](model/results.json), [adapter tensor shapes](model/tensors.json) and [the exact splits and source fields](data/README.md). The [first experiment](trial1/results.json) used four epochs at 0.00016. It had lower loss but larger continuity failures. Only the selected checkpoint is distributed.
 

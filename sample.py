@@ -2,15 +2,20 @@ import json,sys,urllib.request,time,hashlib,datetime
 from pathlib import Path
 root=Path(__file__).resolve().parent
 from engine import Engine,BASE,ADAPTER
-prompt='写一段三百字左右的现代百合小说。分手两年后，林晚在深夜的便利店碰见了前女友沈乔。沈乔买了一把伞，外面却没下雨。写出两个女人都想让对方多留一会儿、又都不肯先开口的暧昧。只写正文。'
+prompt='写一段三百字左右的现代爱情小说。故事从一家即将打烊的便利店开始。只写正文。'
 reqdata={'model':'gemma4-baihe','messages':[{'role':'user','content':prompt}],'stream':True,'stream_options':{'include_usage':True},'temperature':.74,'top_p':.92,'top_k':48,'repeat_penalty':1.075,'seed':14283,'max_tokens':900,'lora':[{'id':0,'scale':1.0}],'chat_template_kwargs':{'enable_thinking':False}}
-record={'date':datetime.datetime.now().astimezone().isoformat(),'runtime':'llama.cpp b13656, local CPU, 4 threads, 4096 context','base':BASE.name,'adapter_sha256':hashlib.sha256(ADAPTER.read_bytes()).hexdigest(),'request':reqdata}
-out=root/'tmp'/'sample-replay.json'
+variant=sys.argv[1]
+if variant not in ('base','tuned'):raise ValueError("Choose base or tuned")
+tuned=variant=='tuned'
+if not tuned:reqdata.pop('lora')
+record={'date':datetime.date.today().isoformat(),'runtime':'llama.cpp b13656, local CPU, 4 threads, 4096 context','base':BASE.name,'adapter_sha256':hashlib.sha256(ADAPTER.read_bytes()).hexdigest() if tuned else None,'request':reqdata}
+out=root/'tmp'/f'neutral-{variant}.json'
+if out.exists():raise FileExistsError(out)
 clock=time.perf_counter_ns
 start=clock()
-with Engine(True) as e:
+with Engine(tuned) as e:
     ready=clock()
-    print('Server ready, adapter verified',flush=True)
+    print('Server ready',variant,flush=True)
     payload=urllib.request.Request(e.url+'/v1/chat/completions',json.dumps(reqdata).encode(),{'Content-Type':'application/json','Authorization':'Bearer '+e.secret})
     first=None;pieces=[]
     begin=clock()
@@ -35,4 +40,4 @@ with Engine(True) as e:
     time.sleep(.35)
 record['server_log']=[s for s in Path(e.log.name).read_text(encoding='utf8',errors='replace').splitlines() if 'print_timing' in s and 'time =' in s]
 out.write_text(json.dumps(record,indent=2,ensure_ascii=False),encoding='utf8')
-print(out.read_text(encoding='utf8'))
+print(out.name,record['timings'],record['finish_reason'],flush=True)
