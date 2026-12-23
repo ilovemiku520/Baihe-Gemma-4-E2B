@@ -1,0 +1,807 @@
+{
+  "model": "mix29",
+  "sha256": "604b72327fc139a896cc4ffccc08262bb13b6727b87167cd1e3b02ef3b620ce9",
+  "scale": 1.0,
+  "results": [
+    {
+      "id": "d01",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段三百字左右的现代爱情小说。故事从一家即将打烊的便利店开始。只写正文。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 14283,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "灯光昏黄，阿瑶推着购物车，想买一瓶冰镇汽水。她习惯性地把手伸向货架上那本她想很久的诗集，却被一个高挑的身影挡住了。\n\n“要买点什么？” 声音低沉，带着一丝不容拒绝的温柔。\n\n阿瑶抬起头，对上那双深邃的眼睛。是她刚搬来的邻居，夏薇。她们认识不到一个月，却像是相识了很久。\n\n“随便吧，” 阿瑶心跳漏了一拍，“你看起来像个会说话的雕塑。”\n\n夏薇笑了，声音像碎冰一样清脆。“我只是在等你开口。”\n\n那天晚上，便利店关门后，她们没有急着回家。夏薇说她去隔壁老旧的咖啡馆找人，阿瑶陪她走了一段没尽头的街。直到街角，夏薇停下脚步，忽然伸手，轻轻拂去了阿瑶耳边一缕因为寒冷而凌乱的发丝。\n\n“你真好，” 夏薇轻声说，“从你踏进这扇门开始，我就知道，我的世界，要从这里开始。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 300.797,
+        "prompt_per_token_ms": 8.5942,
+        "prompt_per_second": 116.35754345954247,
+        "predicted_n": 258,
+        "predicted_ms": 6887.203,
+        "predicted_per_token_ms": 26.79845525291829,
+        "predicted_per_second": 37.31558369921723
+      },
+      "usage": {
+        "completion_tokens": 258,
+        "prompt_tokens": 35,
+        "total_tokens": 293,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d02",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "来个短篇爱情故事，写一个人吃醋，别用吃醋这两个字。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4216,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "林瑶和她的女友宋雪在一家新开的法式餐厅里。她刚从会议回来，一进门就看到宋雪正笑着跟服务员点餐。\n\n林瑶习惯性地拉着她坐下，想说些工作上的琐事。但当她看到宋雪的眼神，忽然觉得有些不对劲。\n\n宋雪的目光一直停留在她面前的那个侍者身上，那是一种带着笑意的、全然的专注。她把手轻轻搭在侍者的手臂上，姿态自然得像是在讨论一道菜的搭配。\n\n林瑶的心头忽然涌起一股酸涩。她知道宋雪是客气，但那种亲密无间的默契，她想占有。她想说一句“你别跟人说话”，或者干脆把她拉到身边。\n\n她只是安静地看着她们。\n\n等侍者端上菜，宋雪转过头，正好对上她。她没有说话，只是轻轻地用指尖碰了碰她手腕上那块她送的玉镯。\n\n林瑶感觉到自己的手心微微发热。她忽然觉得，她所有的心思，都像被一只看不见的手，悄悄地从她身边移开，落在了宋雪身上。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 28,
+        "prompt_ms": 305.533,
+        "prompt_per_token_ms": 10.911892857142858,
+        "prompt_per_second": 91.64312856549046,
+        "predicted_n": 271,
+        "predicted_ms": 7332.674,
+        "predicted_per_token_ms": 27.15805185185185,
+        "predicted_per_second": 36.82149240508988
+      },
+      "usage": {
+        "completion_tokens": 271,
+        "prompt_tokens": 28,
+        "total_tokens": 299,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d03",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段久别重逢的恋爱小说，地点是空无一人的候机厅。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4217,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "沈薇和她的女友宋瑶，在机场的候机厅里重逢。\n\n她们已经很久没有见面了，足足两年。这期间，她们各自奔赴不同的城市，生活轨迹彻底岔开，像两条平行线，直到这次，她们的轨道再次交汇。\n\n沈薇坐在靠窗的沙发上，手里拿着一本她从不读的书，试图用书页的纹理来掩盖自己的心跳。她穿着一件米白色的羊绒衫，看起来平静得像一潭死水。\n\n“你真来了。”宋瑶的声音带着一丝难以察觉的颤抖，像是怕打破这片寂静。\n\n沈薇抬起眼，目光落在对面那张椅子上。宋瑶穿着一件深蓝色的风衣，肩头微微侧着，像一幅被风吹散的画。她们之间，隔着一个空荡荡的过道，仿佛有无形的墙在阻隔她们。\n\n“我来了。”沈薇轻声说，声音很平，但她能感觉到，自己的呼吸比平时要浅一些。\n\n她们的目光在空中交汇，没有多余的言语。那是一种漫长到近乎疼痛的对视，像两颗被搁置了很久的星辰，终于在同一片夜空中重新亮起。\n\n“你瘦了。”宋瑶忽然打破了沉默，语气里带着一种责备，又像是自责。\n\n沈薇笑了笑，笑意很浅：“我只是适应了新的气候。”\n\n她们的重逢，并没有像电影里那样轰轰烈烈。没有拥抱，没有热烈的言语，只有两个人在空旷的候机厅里，慢慢地靠近。\n\n她们坐下，对视着彼此。空气里弥漫着淡淡的消毒水味，还有她们身上各自的味道——一种清冽的薄荷香，一种温暖的木质香。\n\n“你还记得我最讨厌什么吗？”宋瑶忽然问，声音低得几乎听不见。\n\n沈薇愣了一下，她想起了她曾经为她买过一整箱的进口巧克力，因为她对甜食有近乎偏执的洁癖。\n\n“你讨厌我把咖啡放凉。”\n\n“嗯。”宋瑶轻轻点头，“我以为你忘了。”\n\n沈薇忽然觉得眼眶有点湿润。她们之间那些琐碎的、日常的、甚至有些幼稚的习惯，都清晰地刻在了记忆里。她们没有多说，只是静静地听着彼此的呼吸。\n\n时间在候机厅里流淌得异常缓慢。她们聊了很久，聊她们各自的生活，聊那些无法言说的遗憾，聊那些被尘封起来的梦想。她们发现，虽然她们的轨迹不同，但她们对生活的热忱，却从未改变。\n\n当她们终于决定去下一个目的地时，宋瑶轻轻拉了拉她肩上的包。\n\n“走吧。”\n\n她们走出了候机厅，迎着机场冷冽的空气。阳光刺眼，但她们不再躲闪。她们并肩走着，没有急着去寻找下一班飞机，而是沿着走廊慢慢走到了出口。\n\n在登机口，她们没有再多说一句“再见”。她们只是对视了一眼，然后，用一种近乎仪式性的温柔，轻轻地碰了碰对方的手背。\n\n那触感，带着久别重逢的颤栗，却又无比熟悉。她们知道，无论她们下一站去哪里，她们之间那条线，永远不会断开。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 313.906,
+        "prompt_per_token_ms": 10.824344827586208,
+        "prompt_per_second": 92.38434435786509,
+        "predicted_n": 757,
+        "predicted_ms": 20923.543,
+        "predicted_per_token_ms": 27.676644179894183,
+        "predicted_per_second": 36.131548084375574
+      },
+      "usage": {
+        "completion_tokens": 757,
+        "prompt_tokens": 29,
+        "total_tokens": 786,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d04",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "请以一个动作开头，写一段古风言情，约两百字。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4218,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "她轻轻拂开鬓边一缕垂落的发丝，动作间，一双清冷的眸子便凝在了对面的他身上。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 27,
+        "prompt_ms": 309.055,
+        "prompt_per_token_ms": 11.446481481481483,
+        "prompt_per_second": 87.3630907120092,
+        "predicted_n": 31,
+        "predicted_ms": 767.565,
+        "predicted_per_token_ms": 25.585500000000003,
+        "predicted_per_second": 39.08463778311934
+      },
+      "usage": {
+        "completion_tokens": 31,
+        "prompt_tokens": 27,
+        "total_tokens": 58,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d05",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "给我一段恋爱轻喜剧，结尾有一个小反转。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4219,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "陆瑶和她的女朋友宋琳，正在为她们的“同居”生活感到头疼。她们的公寓楼下，有一家开了一家咖啡馆，老板娘叫吴姐，她每天早上都会给她们做一杯特调的“情侣咖啡”。\n\n陆瑶和宋琳刚搬进来，就发现她们的“情侣咖啡”口味完全不同。吴姐的咖啡是浓郁的黑巧配香草，而她们俩的口味却是“冰镇燕麦拿铁，加一颗焦糖玛奇朵”。\n\n“吴姐，您这咖啡是不是有点太甜了？”宋琳喝了一大口，眉头皱了起来，“我可不是吃甜食的。”\n\n吴姐笑得一脸无辜：“那是因为您没吃过我家的‘情侣咖啡’。它可不是随便加点糖就能调整的。”\n\n陆瑶凑过去，好奇地问：“那是什么？”\n\n吴姐神秘兮兮地把咖啡杯推了过来。里面是两杯分给她们的咖啡。\n\n“你看，”吴姐指着她们的杯子，“我给你们的，是你们俩的口味组合。我猜，你们俩的咖啡口味，一定有某种‘化学反应’。”\n\n宋琳一撇嘴：“化学反应？这算什么？”\n\n陆瑶却突然明白了什么。她看着那杯冰镇燕麦拿铁，又看了看吴姐的黑巧咖啡，突然笑出了声。\n\n“原来是这样！”\n\n她们俩一拍大腿，发现她们的咖啡口味，竟然是互相“中和”后产生的完美平衡。她们的口味是彼此的对立面，只有这样才能达到最完美的和谐。\n\n“那您下次给我做一杯‘冰镇燕麦拿铁’，我保证不加糖。”陆瑶挑了挑眉。\n\n吴姐一愣，随即大笑起来：“行行行，我保证！不过，下次你们俩要一起去试吃我的‘情侣咖啡’，看看你们的‘化学反应’到底有多惊艳！”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 21,
+        "prompt_ms": 317.223,
+        "prompt_per_token_ms": 15.105857142857143,
+        "prompt_per_second": 66.19948742682593,
+        "predicted_n": 438,
+        "predicted_ms": 12031.933,
+        "predicted_per_token_ms": 27.533027459954237,
+        "predicted_per_second": 36.32001607721718
+      },
+      "usage": {
+        "completion_tokens": 438,
+        "prompt_tokens": 21,
+        "total_tokens": 459,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d06",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段关于告白的小说，穿插几句方言。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4220,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "沈薇和她的女朋友宋晴在一家老字号的茶馆里坐下。窗外是黄昏，天边泛着橘红色的光。\n\n“你真想告我？”宋晴放下手中的茶盏，眼神里带着一丝小心翼翼。\n\n沈薇抿了抿唇，她心里早就酝酿好了这句话，但一开口，喉咙就有些发紧。她拿起桌上的小碟子，轻轻地把那块她偷偷藏了很久的玉佩推了过去。\n\n“我一直想跟你说，我喜欢你很久了。”\n\n宋晴的眼睛一下子亮了。她拿起玉佩，摩挲着那温润的质地，像是在确认这东西的真实性。她抬起头，眼眶红红的，声音有些哽咽：“你……你真喜欢我？”\n\n沈薇的心跳得很快，她知道自己不能再藏着掖着了。她看着眼前这个她心心念念的人，轻轻地笑了笑，那笑容里带着她特有的、略显笨拙的温柔。\n\n“你知不知道，我跟你在一起的时候，每天都觉得心里头有根针扎着，但一想到你，那针就没那么疼了。”\n\n宋晴被她这句话看得有些不知所措。她深吸一口气，忽然伸手，轻轻地握住了沈薇的手。\n\n“我早就知道，你心里有我。我这人，就是不爱说那些虚的，但我跟你在一起，就感觉这世界都变得有颜色了。”\n\n沈薇感觉到自己的眼眶也湿润了。她轻轻回握住宋晴的手，那份温暖熨帖着她心底所有的忐忑。\n\n“那我……那我正式跟你告白。”\n\n宋晴笑了，笑得像一朵盛开的春花，将所有的温柔都化作了笑声。她凑近了些，轻声说：“好，我等你这句话很久了。”\n\n沈薇知道，从这一刻起，她们的未来，就有了彼此的约定。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 24,
+        "prompt_ms": 321.698,
+        "prompt_per_token_ms": 13.404083333333332,
+        "prompt_per_second": 74.60413182550094,
+        "predicted_n": 438,
+        "predicted_ms": 12030.163,
+        "predicted_per_token_ms": 27.528977116704805,
+        "predicted_per_second": 36.32535984757646
+      },
+      "usage": {
+        "completion_tokens": 438,
+        "prompt_tokens": 24,
+        "total_tokens": 462,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d07",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段异地恋的故事。以一通打错的电话开场。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4221,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "沈薇和她的女友杨悦已经异地恋两年了。她们约定每周末都会在视频里“看一次日出”，但这次，电话却打错了。\n\n“喂，是哪位？” 杨悦的声音带着一丝疑惑。\n\n沈薇愣住了，她刚才明明是拨给闺蜜小雅的号码。她小心翼翼地想解释，但喉咙像是被什么堵住了，只能挤出两个字：“对不起。”\n\n“对不起？你是不是打错了？” 杨悦的声音听起来有点失落。\n\n沈薇深吸一口气，强迫自己冷静下来。她知道，这通电话的错，意味着她们的“日出”计划要推迟了。她们的周末，从本该是分享彼此生活琐碎的温馨时刻，变成了一场尴尬的疏离。\n\n“我……我刚才想给你发个语音，结果打错了。” 沈薇的声音有些沙哑。\n\n电话那头沉默了几秒。她能想象到杨悦现在一定在厨房里，手里拿着刚泡好的茶，正准备给她们的“日出”定个主题。\n\n“行，” 杨悦终于开口，语气平静得像一潭死水，“那你现在说，你想做什么？”\n\n沈薇看着窗外，天色已经暗了下来。她想说，她想告诉她，她已经开始有点习惯这种“半日出”的日常了。她想说，她已经开始习惯一个人看夜空，而不是每天都期待着那个固定时间出现的脸。\n\n“我……我想跟你说，我最近在看一本书。” 沈薇试探着说。\n\n“什么书？”\n\n“一本关于北极光的书。我发现，有些风景，是需要你陪着才能真正看到。”\n\n电话那头，传来一声轻微的叹息。这叹息里没有责备，只有一种被理解的疲惫。\n\n“那你明天晚上，别急着睡。我给你发个照片，是今天我看到的北极光。” 杨悦的声音带着一丝笑意。\n\n沈薇的心一下子被温暖了。她知道，她们的距离再远，也无法隔断彼此的感知。她挂断电话，看着手机屏幕上那个熟悉的、带着疲惫笑意的头像。\n\n她没有再想打错电话的事。她只是静静地靠在沙发上，等她发来的照片，慢慢地，把那份异地的疏离感，重新融化成一种温柔的陪伴。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 26,
+        "prompt_ms": 325.051,
+        "prompt_per_token_ms": 12.501961538461538,
+        "prompt_per_second": 79.98744812352524,
+        "predicted_n": 531,
+        "predicted_ms": 14708.501,
+        "predicted_per_token_ms": 27.751888679245283,
+        "predicted_per_second": 36.03358357184052
+      },
+      "usage": {
+        "completion_tokens": 531,
+        "prompt_tokens": 26,
+        "total_tokens": 557,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d08",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段暧昧期的心动，背景是近未来，只给小说正文。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4222,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "林薇和她的女友宋瑶在一家仿生咖啡馆里。窗外是霓虹闪烁的城市夜景，空气中弥漫着合成香草的味道。\n\n“你今天穿的这件外套，很适合你。”宋瑶轻声说，她端起手中的热饮，目光落在林薇的颈侧。\n\n林薇的心跳漏了一拍。她知道这不只是客套话。她抬手，轻轻拂过那件深灰色的仿皮面料，指尖触碰到她耳垂上那颗微小的、闪烁着冷光的植入物。\n\n“你觉得呢？”她反问，声音有些沙哑。\n\n宋瑶的眼神变得很深，像两潭深蓝的液态金属。“我感觉……我好像很久没有这么认真地看你一眼了。”\n\n她没有说话，只是把那杯咖啡推了过去。咖啡杯的边缘，不经意地碰到了她自己的手心。那一下，像是电流穿过，让她们的指尖都微微发烫。\n\n林薇屏住呼吸，看着宋瑶的指尖，那里的皮肤比她想象的要温热得多。她想伸手去握住，但又怕打破这微妙的平衡。\n\n“我喜欢你，”林薇终于开口，声音很轻，像是怕惊动了周围的传感器。“但我更喜欢……我们之间这种，随时可能被数据清除的、不确定感。”\n\n宋瑶笑了，那笑容里带着一种近乎脆弱的依赖。“那我们再慢慢享受它吧。我不想让它消失。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 28,
+        "prompt_ms": 329.583,
+        "prompt_per_token_ms": 11.770821428571429,
+        "prompt_per_second": 84.95583813485524,
+        "predicted_n": 342,
+        "predicted_ms": 9370.426,
+        "predicted_per_token_ms": 27.47925513196481,
+        "predicted_per_second": 36.39108830270897
+      },
+      "usage": {
+        "completion_tokens": 342,
+        "prompt_tokens": 28,
+        "total_tokens": 370,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d09",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段爱情小说。有个男快递员把一束花送到了隔壁。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4223,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "陆薇和她的女友宋晴住得隔壁，她们的窗户紧挨着，每天都能听到彼此的脚步声、翻书声，甚至连她们的呼吸声都像潮汐一样交织在一起。\n\n宋晴是设计师，总喜欢在阳台上摆一盆她亲手种的茉莉。她对外界的喧嚣很敏感，更喜欢这种安静的、属于她们俩的“共存”。\n\n直到那个周六的下午，快递小哥推开门，手里提着一束红玫瑰。\n\n“送给隔壁的。”小哥把花轻轻放在了阳台的栏杆上，然后转身就走了。\n\n陆薇愣住了。她习惯了快递的单据，但那束花却带着一种近乎仪式感的重量。她小心翼翼地把花抱进屋里，放在了茶几上。\n\n“你还记得吗？”她问。\n\n宋晴正在厨房切菜，听到这话，她放下刀，转过身。她们俩对彼此的了解，已经超越了日常的琐碎，进入了一种只有她们两人才懂的默契。\n\n陆薇笑了笑，指了指那束花。“我记得。你上次说，想让她们知道，她们的春天，也属于我们。”\n\n宋晴走过来，轻轻抱住了她。她们的身体紧贴着，空气中弥漫着茉莉的清香和她们彼此的气息。\n\n“那她们会高兴吗？”宋晴轻声问。\n\n陆薇没有回答，只是抬手，轻轻拂过宋晴耳边的发丝。\n\n“她们会高兴。”她低声说，“她们会知道，她们的春天，是和你一起开的。”\n\n第二天，快递小哥又来了。这次是另一束花，一束蓝色的鸢尾。\n\n陆薇把花放在了窗台，她知道，这不仅仅是一束花，而是她们之间，悄悄达成的、关于“共存”的约定。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 27,
+        "prompt_ms": 101.395,
+        "prompt_per_token_ms": 3.75537037037037,
+        "prompt_per_second": 266.2853197889442,
+        "predicted_n": 427,
+        "predicted_ms": 11808.274,
+        "predicted_per_token_ms": 27.71895305164319,
+        "predicted_per_second": 36.076398633703796
+      },
+      "usage": {
+        "completion_tokens": 427,
+        "prompt_tokens": 27,
+        "total_tokens": 454,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d10",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一个甜甜的恋爱故事，主角的哥哥负责开车，顺便吐槽几句。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4224,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "林薇和她的女友唐悦，在一家小餐馆里约会。她们俩都是外地来的，第一次坐高铁，路上累得她们俩都想睡着。\n\n“哥哥，你别开这么快，我眼睛都要睁不开了。” 林薇靠在椅背上，轻轻推了推她身边人的手臂。\n\n坐在副驾驶的哥哥陈晴，正专注地看着路况，眉头微微皱着。她听见妹妹的声音，侧过头，轻轻地把手搭在了后座的扶手上。\n\n“行了，别闹了。我跟你说，这趟高铁开得挺稳的，你多想一想，是不是想睡着了？” 陈晴语气里带着一丝揶揄，但眼神里却全是宠溺。\n\n唐悦一听，立刻把头靠在了窗玻璃上，假装睡着了。\n\n“嗯？怎么了？” 林薇好奇地问。\n\n“她好像想睡着了。” 陈晴轻声说，“你别管她，她一睡着就睡着了。”\n\n林薇回头看了一眼，只见唐悦的睫毛微微颤动，眼睛已经闭上了。她轻轻地拍了拍妹妹的后背，心里却涌起一股暖流。\n\n“行吧，我再陪她一会儿。”\n\n陈晴叹了口气，伸手摸了摸自己的脸颊，轻声抱怨道：“真是的，这小妮子，一到外面就想睡着。你可别怪我没提醒你，她要是真睡着了，我可得一个人扛着。”\n\n林薇笑着把头靠在了陈晴的肩膀上，她们俩一起在车厢里，享受着这份安静的陪伴。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 104.698,
+        "prompt_per_token_ms": 3.6102758620689652,
+        "prompt_per_second": 276.98714397600725,
+        "predicted_n": 370,
+        "predicted_ms": 10433.41,
+        "predicted_per_token_ms": 28.274823848238483,
+        "predicted_per_second": 35.367152254152764
+      },
+      "usage": {
+        "completion_tokens": 370,
+        "prompt_tokens": 29,
+        "total_tokens": 399,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d11",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段现代爱情小说。男同事老周借走了一件重要的东西，闹出误会。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4225,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "林薇和她的女友宋妍在公司里一起工作，她们的感情就像她们的合作项目一样，紧密而默契。可最近，她们的合作关系却因为一个名叫老周的男同事而变得微妙起来。\n\n林薇负责给客户做PPT，需要一份她精心准备的资料。她把U盘插到电脑上，正准备离开工位，却发现桌上空空如也。她抬头一看，老周正靠在墙边，手里拿着那个U盘，脸上带着一种“我帮你保管着”的认真表情。\n\n“老周，这是我给王总准备的资料，你借走了吗？”林薇问。\n\n老周一愣，随即露出一个略显尴尬的笑容：“借走？哪有这么大个东西？”\n\n林薇心里咯噔一下。她知道那不是什么小物件，那是她为这次重要提案准备的全部核心数据。\n\n“你……你拿走了？”\n\n“拿走了，明天我回来还给你。”老周说着，把U盘塞进了自己的口袋。\n\n林薇看着他，觉得有点不舒服。她知道老周最近在家里装修，需要一些工具，她也想帮他找个地方放东西。\n\n“行，你明天记得还给我。”\n\n第二天，林薇按捺不住好奇心，偷偷溜到老周的家。她一进门，就发现客厅里堆满了各种工具箱，而她要找的U盘，正被老周用胶带粘在冰箱门上。\n\n“老周，你这是在干什么？”林薇把U盘拿出来，指着那张贴在冰箱上的纸条。\n\n老周的脸色一下子变了，他赶紧把U盘拿过来，动作有些急促：“哎呀，我不是说好明天还你吗？我这不是怕丢了嘛。”\n\n“你借走我的东西，这是什么意思？”林薇的声音有点冷。\n\n老周叹了口气，语气里带着一丝委屈：“我不是想借，我是想帮你保管。你昨天说你手头紧，我怕你弄丢了。我本来想找个地方放着，结果你一走，我怕它被谁拿走，就暂时放在我这儿。”\n\n林薇沉默了。她知道老周是想帮她，但这种“借”的方式，让她觉得自己的东西被轻视了。\n\n“我不是说要找个地方放着吗？你直接拿走了，这不就是借吗？”\n\n老周看着她，眼眶有点红：“我不是想跟你闹别扭。我只是想帮你保管一下，你这么重要的事情，我怕它出事。”\n\n林薇看着他，忽然觉得那件U盘的价值远不如老周的解释重要。她知道，工作上的事情，有时候比什么都更复杂。\n\n“行，”林薇把U盘递回去，“但下次，你直接跟我说，别搞这些弯弯绕绕。”\n\n老周接过U盘，这次没有再往自己的口袋里揣。他笑了笑，伸手轻轻拍了拍她放在桌上的手。\n\n“行，我记住了。以后有事，直接说。”\n\n林薇看着他，忽然发现，她一直以为她们之间那点小小的误会，是她自己多想出来的。而老周，只是在用他自己的方式，笨拙地表达一种关心。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 31,
+        "prompt_ms": 117.395,
+        "prompt_per_token_ms": 3.7869354838709675,
+        "prompt_per_second": 264.0657608927126,
+        "predicted_n": 735,
+        "predicted_ms": 18749.414,
+        "predicted_per_token_ms": 25.54416076294278,
+        "predicted_per_second": 39.14789016872741
+      },
+      "usage": {
+        "completion_tokens": 735,
+        "prompt_tokens": 31,
+        "total_tokens": 766,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d12",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "来段爱情小说，开头写爸爸在家里修收音机。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4226,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "陆瑶和她的女朋友宋雪刚从外地回来，她俩的父母正忙着收拾行李。她爸爸在客厅里修收音机，手里拿着一把小螺丝刀，对着一堆线头费劲地拨弄。\n\n“爸，您别老是修那个。”宋雪把她带来的行李箱往沙发上一扔，她看到爸爸的眉头拧得像个小疙瘩，心里一酸。\n\n“这收音机坏了，我得修好。”爸爸没抬头，声音有点沙哑，“你妈说，她想听她老家那边的歌，我得把线头弄好。”\n\n陆瑶走过去，轻轻拍了拍爸爸的肩膀。她知道，爸爸一整天都在忙着修这个旧收音机，就是想让她们听听她们的“远方”。\n\n“行，我帮你看着。”\n\n她蹲下身，帮爸爸把那根缠绕在一起的电线捋顺了。她知道，这收音机不仅仅是用来听歌的，更是爸爸用来跟她们保持联系的桥梁。\n\n等她把最后一段线头弄好，爸爸才抬起头，嘴角咧开一个笑：“行了，现在能听到了。”\n\n他按下开关，一阵熟悉的、带着点沙沙声的音乐从喇叭里钻出来。是她们小时候最爱的那首老歌，旋律带着点陈旧的温暖。\n\n宋雪靠在沙发上，轻轻地靠在了她身边。她看着爸爸专注的侧脸，忽然觉得，这个家里，连空气都带着一种熟悉的、熨帖的温度。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 24,
+        "prompt_ms": 93.673,
+        "prompt_per_token_ms": 3.9030416666666667,
+        "prompt_per_second": 256.21043416993155,
+        "predicted_n": 348,
+        "predicted_ms": 9759.798,
+        "predicted_per_token_ms": 28.12621902017291,
+        "predicted_per_second": 35.55401454005503
+      },
+      "usage": {
+        "completion_tokens": 348,
+        "prompt_tokens": 24,
+        "total_tokens": 372,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "h10",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段闯荡江湖时情窦再开的故事。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 59119,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "沈瑶和她的女朋友宋雪刚从城里出来，便被一队护镖的伙计拦住了去路。这队人身形彪悍，一身粗布麻衣，面容冷峻，显然是江湖上出了名的“铁手”。\n\n“姑娘，你这小身板，还想往哪儿走？”领头的一个壮汉粗声粗气地问道。\n\n沈瑶一愣，她本以为自己能靠着一双绣花鞋，在江湖上过得潇洒自在。她正想解释她们要去趟远方的客栈，却被另一人按住了肩膀。\n\n“行了，别磨蹭了。”一个年轻的伙计笑着说，“咱们这趟货，要赶路快，你得跟着我们走。以后哪儿出事，咱们可得一起扛。”\n\n沈瑶看着那队人，心中有些不安。她知道宋雪在城里等她们，但她更想去看看这座江湖到底有多么险恶。她低头看了看自己那双绣花鞋，她们的“闯荡江湖”之旅，似乎从这一刻起，就有了新的颜色。\n\n她被强行带上了马车，一路颠簸。在夜里，她靠在窗边，看着那片漆黑的夜色，忽然觉得心头有些发烫。她开始留意身边那些伙计的动作，她们的眼神，她们的呼吸，都带着一种与寻常女子不同的沉稳与锐利。\n\n有一次，她们在山坳里歇脚，天色渐暗。一队劫匪突然出现，人数比预想的要多得多。半夜的刀光剑影，惊心动魄。在混乱中，她本能地去拉拽身边的一个女伙计，想让她躲到墙角。\n\n那女子却猛地转身，一把抱住了她，将她紧紧地护在身后。她身上带着一股汗水和铁锈混合的粗粝味道，但那双眼睛却亮得惊人，带着一种不容置疑的坚定。\n\n“别怕，”女伙计低声说，声音沙哑，却像一根细针扎进了沈瑶的心窝，“我跟你一起。”\n\n那一刻，她不再是那个只知道在城里绣花针线、小心翼翼的姑娘。她感受到了那种被保护的暖意，也感觉到一种全新的、带着危险气息的悸动。\n\n她们在接下来的路程里，没有再有任何言语，但彼此的呼吸都变得小心翼翼。她们的身体靠得更近了，那份战火的温度，比任何甜言蜜语都更让人心跳加速。\n\n当她们终于抵达目的地，夜色已深。她们在客栈的狭小房间里，靠着一盏昏黄的油灯。\n\n沈瑶轻轻推开门，她知道，她们的“闯荡江湖”，才刚刚开始。她抬起头，看着身旁那个抱着她手臂的女子。那双眼睛里，藏着比刀剑更锋利的秘密，而她，也终于明白，江湖的危险，或许比她想象的要温柔得多。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 21,
+        "prompt_ms": 108.651,
+        "prompt_per_token_ms": 5.173857142857143,
+        "prompt_per_second": 193.279399177182,
+        "predicted_n": 686,
+        "predicted_ms": 15153.667,
+        "predicted_per_token_ms": 22.122141605839417,
+        "predicted_per_second": 45.20358009714744
+      },
+      "usage": {
+        "completion_tokens": 686,
+        "prompt_tokens": 21,
+        "total_tokens": 707,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "h15",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "爱情轻喜剧，主人公的弟弟非要来当约会的摄影师。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 59124,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "叶婷和她的女朋友宋薇在一家小咖啡馆里谈论着她们的未来。宋薇是那种会为她选出最合适的裙子、最适合她气质的伴侣。而她们的弟弟，小宇，却非要来当她们约会的摄影师。\n\n“我跟你说，我不是随便拍拍。”小宇把相机架在桌子上，对着她们俩笑得像个专业摄影师，“我可是有‘情感深度’的。我保证，这几张照片，能让你们俩的爱情故事，在朋友圈里炸开。”\n\n叶婷和宋薇对视一眼，她们知道小宇的“专业”是带着一股不容置疑的坚持。她们俩的爱情，从一开始就充满了浪漫的火花，但小宇却非要用镜头去捕捉那些微妙的、不经意的瞬间。\n\n“你确定？你拍出来的照片，会比我拍的更‘有感觉’吗？”宋薇挑了挑眉。\n\n“当然！我能捕捉到你们之间那种‘心照不宣’的默契。”小宇得意地说，“比如，当婷姐因为一个细节笑出来的时候，你俩的眼神交流，那才是最珍贵的。”\n\n叶婷笑着摇摇头，她知道小宇的坚持是无理取闹的，但她也知道，小宇的爱意，藏在这些不经意的瞬间里。\n\n“行吧，你来拍。不过，我可不保证你们俩能拍出什么‘高光时刻’。”\n\n小宇一听这话，立刻严肃起来：“我保证！我拍的每一张照片，都得是‘高光’！”\n\n于是，她们开始了“摄影之旅”。\n\n第一站，她们去了一家老旧的画廊。小宇坚持要拍她们俩在展品前，一个对着画讲解，一个偷偷看手机的瞬间。结果，他拍出的照片里，她们俩的表情是：婷姐一脸严肃地讲解，宋薇则低头看手机，眼神里带着一丝无奈的笑意。\n\n“这不就是你们日常吗？”她们俩看着照片，笑得合不拢嘴。\n\n第二站，她们去了一家海边小餐馆。小宇说，要拍她们俩在海边散步的浪漫瞬间。结果，他拍了她们俩在等餐的时候，婷姐因为一个海鸥的动作而忍不住笑出声，而宋薇则偷偷用手遮住嘴，藏不住的笑意。\n\n“你看，这就是你们的日常。”小宇拍完，得意洋洋地说，“这才是最真实的爱情。”\n\n叶婷和宋薇看着照片，她们发现，小宇拍的这些“日常”，比她们自己想象的要更真实、更温暖。她们的爱情，不是那种精心策划的浪漫，而是每天一起吃泡面、吐槽工作、互相扶持的那些小事。\n\n最后一次，她们去了一家老式唱片店。小宇说，要拍她们在店里寻找老歌的场景。结果，他拍到的是，婷姐拿着一张泛黄的唱片，她专注地看着唱片上的文字，而宋薇则靠在她身后，轻轻靠着她，嘴角带着一抹温柔的笑。\n\n“这……”她们俩对视一眼，眼眶都有些湿润了。\n\n小宇收起相机，拍了张最满意的那张，递给她们：“好了，你们的爱情故事，现在正式上线了。”\n\n叶婷和宋薇看着那张照片，她们知道，她们的爱情，不需要华丽的背景，也不需要完美的瞬间。她们只需要彼此的陪伴，以及那个坚持要捕捉“真实”的弟弟，为她们的故事定格。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 25,
+        "prompt_ms": 106.127,
+        "prompt_per_token_ms": 4.24508,
+        "prompt_per_second": 235.56682088441207,
+        "predicted_n": 805,
+        "predicted_ms": 15985.749,
+        "predicted_per_token_ms": 19.882772388059703,
+        "predicted_per_second": 50.294796946955685
+      },
+      "usage": {
+        "completion_tokens": 805,
+        "prompt_tokens": 25,
+        "total_tokens": 830,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "h17",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "一段爱情小说。安排男同事小张在中间递个消息，他嘴不严。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 59126,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "陆瑶和她的女友宋薇在公司楼下等候。她们的约会地点是城里新开的一家小餐馆。\n\n“我跟你说，我这周的业绩又崩了。”小张推开门，手里拿着一叠文件，脸上带着一丝疲惫。“老板说要我们俩一起去趟外地，帮她处理点老客户的事。”\n\n陆瑶一听，心头一紧。她知道小张嘴不严，这话里藏着她一直想问的那个问题。\n\n“去哪儿？”她问。\n\n小张把文件往桌上一放，压低了声音，凑近了她。“去……去她家。”\n\n陆瑶愣住了，心跳漏了一拍。她看着小张那张略显局促的脸，想问他到底是什么意思。\n\n“你……你嘴巴怎么这么不严？”她轻声问。\n\n小张挠了挠头，眼神躲闪了一下，最后还是没能说出那个字。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 95.605,
+        "prompt_per_token_ms": 3.296724137931035,
+        "prompt_per_second": 303.33141572093507,
+        "predicted_n": 220,
+        "predicted_ms": 6084.707,
+        "predicted_per_token_ms": 27.784050228310505,
+        "predicted_per_second": 35.99187273931185
+      },
+      "usage": {
+        "completion_tokens": 220,
+        "prompt_tokens": 29,
+        "total_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "h19",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段浪漫短篇。请让一位男服务员记错了预订时间。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 59128,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "叶薇和她的女友宋瑶在一家高档餐厅约好了晚上七点半的晚餐。她提前半小时到达，坐在靠窗的位置，看着窗外霓虹闪烁。\n\n服务员小陈端上菜时，忽然停了下来，对着对面的服务员说：“那个，我记得她们是晚上七点半的预订，对吧？”\n\n另一位服务员点头：“是的，七点半。”\n\n小陈又看了看手机，叹了口气：“抱歉，我记错了。她们是晚上七点。”\n\n叶薇愣了一下，抬眼看向宋瑶。宋瑶的笑容已经凝固在脸上，她轻轻推了推她，示意她别说话。\n\n“七点？” 叶薇重复了一遍，声音很轻，“我以为是七点半呢。”\n\n“哦，抱歉，”小陈赶紧道歉，“我记错了。她们是七点。”\n\n叶薇的嘴角慢慢向上弯起，她看着宋瑶，眼神里充满了笑意。她伸出手，轻轻握住宋瑶的手，然后侧过身，对着小陈露出一个得意的微笑。\n\n“谢谢你，小陈，”她轻声说，“现在我们有整整一个小时的时间，好好享受这晚餐。”\n\n那一晚，她们的晚餐从七点开始，持续到了九点。她们没有急着离开，而是边吃边聊。餐厅里其他客人早已散去，只剩下她们两人。\n\n叶薇看着宋瑶，眼里的光芒比窗外的霓虹还要亮。她知道，有些浪漫，不是靠预定的时间，而是靠那份“失误”带来的无限延长。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 27,
+        "prompt_ms": 107.868,
+        "prompt_per_token_ms": 3.995111111111111,
+        "prompt_per_second": 250.30592946935144,
+        "predicted_n": 353,
+        "predicted_ms": 8986.967,
+        "predicted_per_token_ms": 25.531156250000002,
+        "predicted_per_second": 39.16783048162967
+      },
+      "usage": {
+        "completion_tokens": 353,
+        "prompt_tokens": 27,
+        "total_tokens": 380,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "ui",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "用几句对白写两个人在约会快结束时互相试探。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 90283,
+        "temperature": 0.45,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.025,
+        "dry_multiplier": 0.85,
+        "dry_allowed_length": 5,
+        "dry_penalty_last_n": 384,
+        "dry_base": 1.75,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "叶薇和她的女朋友宋晴在咖啡馆门口，两人都站起身准备离开。\n\n叶薇先开口：“今天挺开心的，你觉得怎么样？”\n\n宋晴轻抿了一口杯里的咖啡，抬眼看着她：“还行吧。不过，我有点好奇，你平时喜欢跟谁约会？”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 26,
+        "prompt_ms": 77.854,
+        "prompt_per_token_ms": 2.9943846153846154,
+        "prompt_per_second": 333.9584350193953,
+        "predicted_n": 69,
+        "predicted_ms": 1915.403,
+        "predicted_per_token_ms": 28.167691176470587,
+        "predicted_per_second": 35.50166727315348
+      },
+      "usage": {
+        "completion_tokens": 69,
+        "prompt_tokens": 26,
+        "total_tokens": 95,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "device": "NVIDIA L40S"
+}

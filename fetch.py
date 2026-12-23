@@ -45,3 +45,6 @@ with cf.ThreadPoolExecutor(2) as e:
     mod=e.submit(download,'https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/resolve/0314792d7f1f7e229411f620751375812bb9faf2/gemma-4-E2B-it-Q4_K_M.gguf','model/gemma-4-E2B-it-Q4_K_M.gguf','740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8',3106738272)
     rt.result()
     mod.result()
+
+from separate import restore
+restore()

@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-24",
+  "runtime": "llama.cpp b13656, local CPU, 4 threads, 4096 context",
+  "base": "separate.gguf",
+  "adapter_sha256": "604b72327fc139a896cc4ffccc08262bb13b6727b87167cd1e3b02ef3b620ce9",
+  "request": {
+    "model": "gemma4-baihe",
+    "messages": [
+      {
+        "role": "user",
+        "content": "写一段三百字左右的现代爱情小说。故事从一家即将打烊的便利店开始。只写正文。"
+      }
+    ],
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "temperature": 0.45,
+    "top_p": 0.92,
+    "top_k": 48,
+    "repeat_penalty": 1.025,
+    "dry_multiplier": 0.85,
+    "dry_allowed_length": 5,
+    "dry_penalty_last_n": 384,
+    "dry_base": 1.75,
+    "seed": 14283,
+    "max_tokens": 900,
+    "lora": [
+      {
+        "id": 0,
+        "scale": 1.0
+      }
+    ],
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "finish_reason": "stop",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 35,
+    "prompt_ms": 165.867,
+    "prompt_per_token_ms": 4.739057142857143,
+    "prompt_per_second": 211.01243767596932,
+    "predicted_n": 208,
+    "predicted_ms": 17397.373,
+    "predicted_per_token_ms": 84.0452801932367,
+    "predicted_per_second": 11.898348101175966
+  },
+  "usage": {
+    "completion_tokens": 208,
+    "prompt_tokens": 35,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "output": "夜色像一层薄纱，笼罩着“夜光”便利店的玻璃窗。小雅推着购物车，准备把最后一罐冰镇汽水带走。她正要转身时，门铃响了。\n\n一个穿着雨衣的男人站在门口，手里拿着一叠折叠起来的纸条。他抬头，眼睛里带着一丝疲惫，但嘴角却勾着一抹笑意。\n\n“你今天买的，都是最甜的。”他轻声说。\n\n小雅愣住了。她只买了三样东西，其中两样都是她自己喜欢的。\n\n“你……是来找我的吗？”\n\n男人没有回答，只是从口袋里掏出一张纸条，递给她。上面写着：“明天，我来找你。”\n\n他转身离开，只留下小雅站在原地，手里紧紧攥着那张纸条。她看着店门缓缓合上，忽然觉得，这夜，好像没有尽头。",
+  "local_client": {
+    "startup_ns": 3023375800,
+    "request_to_first_visible_text_ns": 219357800,
+    "request_ns": 17617598800
+  },
+  "server_log": [
+    "0.20.580.175 I slot print_timing: id  0 | task 1 | prompt eval time =     165.87 ms /    35 tokens (    4.74 ms per token,   211.01 tokens per second)",
+    "0.20.580.187 I slot print_timing: id  0 | task 1 |        eval time =   17397.37 ms /   208 tokens (   84.05 ms per token,    11.90 tokens per second)",
+    "0.20.580.190 I slot print_timing: id  0 | task 1 |       total time =   17563.24 ms /   243 tokens"
+  ]
+}

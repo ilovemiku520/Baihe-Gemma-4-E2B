@@ -1,0 +1,524 @@
+{
+  "model": "wide",
+  "sha256": "d50ffb8dce6ea288be1c2cc356c9eea64bd8823436334be3f6d03b463ba9cf86",
+  "scale": 1.0,
+  "results": [
+    {
+      "id": "d01",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段三百字左右的现代爱情小说。故事从一家即将打烊的便利店开始。只写正文。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 14283,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "霓虹灯还未彻底熄灭，路边一个卖烟的王叔已经把烟盒往外推了推。小青蹲在门口的脚下，一双眼睛像两颗被埋进泥土里的种子，从他手上的空烟盒上爬起来。\n\n“你别站那么久，”王叔把烟推到她面前，“店里人都不来了。”\n小青没接，直接伸手摸了摸那扇半开的门，想看看里面有没有还剩的零钱。门栓又往后一拉，像被拽进一个很窄的缝里。\n“你走吧，”王叔把手上的烟盒塞到她手里，“我今晚得去买点菜。”\n小青抬起头，看见他脸上那道笑痕，正用力地想从那扇门里挤出个东西。她知道要什么，但又没能说出来。\n“别急，”她说，“我给你看看我手机屏幕上的照片。”\n王叔愣住了，他以为是看街边的夜景图。小青把手机往他面前一凑，一张黑白照片上，他戴着帽子、在等她。\n“你还想去哪儿？”\n小青看着他，又伸手摸了摸那张烟盒的边缘，“我问你，是不是得先付钱。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 423.219,
+        "prompt_per_token_ms": 12.091971428571428,
+        "prompt_per_second": 82.69950073129986,
+        "predicted_n": 294,
+        "predicted_ms": 6701.658,
+        "predicted_per_token_ms": 22.87255290102389,
+        "predicted_per_second": 43.72052408523383
+      },
+      "usage": {
+        "completion_tokens": 294,
+        "prompt_tokens": 35,
+        "total_tokens": 329,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d02",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "来个短篇爱情故事，写一个人吃醋，别用吃醋这两个字。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4216,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "雨滴在玻璃上砸出了密集的小鼓点。\n\n阿夏的左手不自觉地摸了摸那块她拿在右手边杯沿上的、带着细小纹路的青花瓷。她想把它挪走，但一抬眼，看到了李阳那双眼睛里那一闪而过的、不该有的温热。\n\n他刚刚从厨房出来，把湿漉漉的单肩裹进那件厚实的米色羊毛大衣里，然后将伞柄往她的肩膀上轻轻一搭。\n\n“阿夏，”李阳的声音有点低哑，“你是不是想问我今天去哪儿了？”\n\n她没接话。左手紧捏着瓷盘边缘的冰凉，右手里却猛地把杯子放回柜台，声音尖得像要撕裂薄纸。“别扯胡话。”\n\n“我可没扯，”他走近一步，俯身，带着一股刚洗完的香皂味，“我说我今天去海边看了个日出。你不是说想看那片蓝吗？我带了伞，特意给你留着。等你爬上山找人拍照，我把手伸给你。”\n\n她没理他。目光只钉在窗外，那里没有潮湿的空气，只有黑色的、正在收拢的雨丝。\n\n“你现在是想让我去给你倒杯热茶？”她说，“还是想让我给你的外套找个干燥的地方？”\n\n李阳笑了，那笑带着一股刚从海风里抽出来的咸味。他抬手，把她左手的指尖轻轻拢住，让它们贴合在一起。然后又顺势拉开她的手腕，重新捏住了杯沿的边缘，想看她是不是还记得那块瓷盘上刻着的一对小猫耳朵。\n\n“我今天还没吃完。”阿夏说。她抬起头，盯着他胸口那件被汗水浸湿的羊毛，像是在确认这件衣服是不是真的能挡住她此刻的冷意。“你先给我弄清楚，那块青花瓷到底有没有发霉。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 28,
+        "prompt_ms": 426.972,
+        "prompt_per_token_ms": 15.248999999999999,
+        "prompt_per_second": 65.5780706931602,
+        "predicted_n": 453,
+        "predicted_ms": 11362.495,
+        "predicted_per_token_ms": 25.138263274336285,
+        "predicted_per_second": 39.77999550274829
+      },
+      "usage": {
+        "completion_tokens": 453,
+        "prompt_tokens": 28,
+        "total_tokens": 481,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d03",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段久别重逢的恋爱小说，地点是空无一人的候机厅。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4217,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "她站在离他半米远的地方，看他站着，像一个被遗弃在空旷客厅里的雕塑。\n\n“你回来了。”她说。\n\n他没动。一只手插进外套口袋里，另一只搭在行李箱的把手上，指尖还捏着那个黄色的行李牌。他没说话，只是抬眼看了她一眼，然后把目光又移回了她的脸颊上。\n\n她知道他在看什么。是那张在机场海报上被裁剪掉一半的、长得像一只正在跳舞的猫。\n\n“我的票，”他说，“你确定不是我买的？”\n\n“这是三周前买的。我从不看回程。”\n他叹了口气，把行李箱往后一推。“我给你带了两个小玩意儿。一个是你的旧沙发垫子，另一个是你最爱的那家咖啡馆的会员卡。”\n\n她没听清什么，但看到他递过来那件皱巴巴的针织衫时，眼睛里的笑意就明显地弯了起来。\n“你还记得我喜欢那个老式灯泡吗？”\n\n“嗯。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 420.239,
+        "prompt_per_token_ms": 14.491,
+        "prompt_per_second": 69.00835001035125,
+        "predicted_n": 246,
+        "predicted_ms": 5548.46,
+        "predicted_per_token_ms": 22.646775510204083,
+        "predicted_per_second": 44.15639654967325
+      },
+      "usage": {
+        "completion_tokens": 246,
+        "prompt_tokens": 29,
+        "total_tokens": 275,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d04",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "请以一个动作开头，写一段古风言情，约两百字。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4218,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "他将一盏茶轻摇，指尖的温度刚好能拂过那盏薄荷叶上的冰晶。\n\n“你瞧这杯茶，”她轻声说，“上头是月光，底下是墨。”\n\n我抬手，把端在茶盘边的手掌翻过去，覆在她的手背上。这半个时辰，我们只聊过那座孤城里新开的画铺。你问我几处藏书位，我只回了三句“不方便”；我听她说几首唐诗，她就挑出两句比我更冷淡的。\n\n今晚，风很大，把青石板上的雨点打成了碎银。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 27,
+        "prompt_ms": 444.666,
+        "prompt_per_token_ms": 16.46911111111111,
+        "prompt_per_second": 60.71973121398983,
+        "predicted_n": 154,
+        "predicted_ms": 3443.557,
+        "predicted_per_token_ms": 22.506908496732024,
+        "predicted_per_second": 44.430802219913886
+      },
+      "usage": {
+        "completion_tokens": 154,
+        "prompt_tokens": 27,
+        "total_tokens": 181,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d05",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "给我一段恋爱轻喜剧，结尾有一个小反转。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4219,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "好的，请看以下这段对话：\n\n**男:** 许诺，你今天穿的裙子是哪家店的？\n**女:** 昨天在那家店试了半小时，我发现她有一条不合身的小短裤，我给她打了电话问能不能换。她说没问题，帮我把新短裤放在门口等我。\n**男:** 那你为什么没有直接去接？\n**女:** 我想看一眼那个新的裙子有没有好看。\n**男:** 哎呀，你连回家都得先打个电话问我一声？\n**女:** 你要是不帮我多看一眼，我就得被她逮住，到时候我们俩的“分手”就成了她给我的“补衣服”。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 21,
+        "prompt_ms": 447.363,
+        "prompt_per_token_ms": 21.303,
+        "prompt_per_second": 46.94174529409003,
+        "predicted_n": 164,
+        "predicted_ms": 3704.022,
+        "predicted_per_token_ms": 22.72406134969325,
+        "predicted_per_second": 44.006218105616
+      },
+      "usage": {
+        "completion_tokens": 164,
+        "prompt_tokens": 21,
+        "total_tokens": 185,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d06",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段关于告白的小说，穿插几句方言。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4220,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "## 晚风送来的“我”\n\n雨已经停了。那阵从山里吹上来的、带着泥土和青草味道的冷风，才刚刚过去半个小时。我站在窗边，看着外面那片被雨水冲刷得油亮的大地。手里还握着一根湿漉漉的烟，抽到一半就扔了。\n\n楼下传来一阵急促的脚步声，带着一股子汗味和潮湿的泥土气。她把伞插进门廊，那张脸在光线下显得有些苍白，但眼睛里却像两颗红玛瑙，一眨不眨地盯着我。\n\n“你没走？”她问。\n\n我没说话。她从脚下捡起一只摔碎的玻璃瓶，仔细擦拭着。\n“把钥匙拿出来。”我说。\n\n她抬手，指尖碰上我胸口那块旧铜徽，然后一整齐地摸到了腰间的钥匙扣。那两个小小的，像是两颗黑曜石一样光滑的玩意儿，被她捏在手里，像是要掂分量。\n“你跟她说一声。”\n\n我把烟头摁灭在烟灰缸里，伸手去拿她那张带着泪痕的脸。一靠近就想把人抱进怀里，可没敢。等我把嘴唇凑到她耳边的时候，她已经把钥匙扣塞进了我手里，像是在分我多少钱。\n\n“你就是个白痴。”她说，“说‘我好想你’才算数。”\n“我不是说了吗？”\n\n她笑起来，那笑声像是雨后穿过篱笆的鸽子群。我说：“等你把那两个钥匙扣都给我拿回去，我再给你一个机会。”\n\n这天我连夜给家里打了电话，告诉阿婆别多管闲事，等下半夜三点，她就想去城里一趟。\n“你真要我一个人跑？”她说，“我得先给你转几张票子，不然哪儿会坐到天亮。”\n\n门被推开。黑漆漆的窗外，有一辆红色的车灯晃了进来。我把头埋进她肩膀上，吸了一大口气。\n“等我走了，”她说，“别让那风吹凉了你。”\n\n她走后，我才从屋里站起来，把湿透的衬衫扔到床上。天色已经黑得像墨汁一样浓了",
+      "stop": "length",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 24,
+        "prompt_ms": 451.07,
+        "prompt_per_token_ms": 18.794583333333332,
+        "prompt_per_second": 53.206819340678834,
+        "predicted_n": 540,
+        "predicted_ms": 13148.039,
+        "predicted_per_token_ms": 24.39339332096475,
+        "predicted_per_second": 40.99470651098616
+      },
+      "usage": {
+        "completion_tokens": 540,
+        "prompt_tokens": 24,
+        "total_tokens": 564,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d07",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段异地恋的故事。以一通打错的电话开场。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4221,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "“喂？你是不是想问我什么时候能去？”\n\n我刚把这句问出口，就听到了小雨在电话那头那边，发出一声带着哭腔的低吼。\n\n“别管我有没有钱。”\n\n我一整天都快被骂哭了好吗，可她还是没停下来。\n我们谈恋爱三年了，每天都能看八百遍彼此的脸。但能让她因为一个电话而崩溃，这听起来就比任何一场吵架都更吓人。\n“别说你不在我身边，要说我来接你。你听我说，我明天一早就要去机场。”\n\n我把手按在耳边，想让声音听上去多正常，多平静。\n“你不是说你先给那个孩子付完学费吗？你还没问过我呢。”\n电话那头一阵沉默，然后是她哭着说的：“我怕我赶不上的班，他会来找我。”\n\n我把手机揣进兜里，站到窗边。\n天刚蒙蒙亮，车停在楼下，我跟一旁的保安说，今天不用加班了。\n我等一个小时，才听见她从那边传来电话里的笑声。\n“喂？你给我找点钱。我明天一早就要去机场。”\n\n",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 26,
+        "prompt_ms": 453.829,
+        "prompt_per_token_ms": 17.45496153846154,
+        "prompt_per_second": 57.290300972392686,
+        "predicted_n": 286,
+        "predicted_ms": 6479.419,
+        "predicted_per_token_ms": 22.73480350877193,
+        "predicted_per_second": 43.98542523642938
+      },
+      "usage": {
+        "completion_tokens": 286,
+        "prompt_tokens": 26,
+        "total_tokens": 312,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d08",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段暧昧期的心动，背景是近未来，只给小说正文。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4222,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "她把头埋在我的颈窝里，小声说：“你是不是又给我整了什么奇怪的系统？”\n\n我摸了摸她的头发，想让她抬起头看看我。但她一动不动，只是轻轻叹了口气，像个被困住的小鸟，摇摇晃晃地往下掉。\n\n“我可没弄坏你的数据，”我低声反驳，“只是把你锁在了我的代码里。”\n\n她把手从我脖子上挪开，用手指勾住了我衬衫的领口，把头往上抬了抬。那双眼睛像两颗微小黑钻，一眨不眨地盯着我。\n“你跟我玩游戏，我就要赢。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 28,
+        "prompt_ms": 457.64,
+        "prompt_per_token_ms": 16.344285714285714,
+        "prompt_per_second": 61.183462984004905,
+        "predicted_n": 154,
+        "predicted_ms": 3437.993,
+        "predicted_per_token_ms": 22.47054248366013,
+        "predicted_per_second": 44.50270841156454
+      },
+      "usage": {
+        "completion_tokens": 154,
+        "prompt_tokens": 28,
+        "total_tokens": 182,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d09",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段爱情小说。有个男快递员把一束花送到了隔壁。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4223,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "夜风带着一丝凉意，将林薇的耳垂轻轻拂过。她抬手摸了摸鬓角，发现那小小的银耳已经完全被汗水浸湿。\n\n“我没睡好。”\n\n“你该去睡觉了。”\n\n“我刚从那个花店回来。”\n\n“‘一见钟情’？你还记得？”\n\n林薇的笑声清脆，像玻璃碎裂的声音。她把背包扔在沙发上，指尖却紧紧扣着那张照片。\n\n是三年前，她被一个快递员送来一束玫瑰，他提着包裹走过她的楼下。那个女孩当时正在看手机，没抬头。\n“你以为我没有给你发‘新恋情’的提醒。”\n\n林薇把手机递过去，“你看这花店的人，她们都说我上辈子是卖菜的，不然怎么会这样被送来一整束玫瑰？”\n\n她从手机里翻出那张照片，一张刚拍好的合影。\n“你觉得，我的‘前任’是不是就是那个快递员？”\n\n林薇笑得眼角都皱起来了，“他不是说我‘一见钟情’的吗？我找了三个月，才知道他是想给我送花。”\n\n她把那张照片翻过来，露出侧脸。\n“你还记得我们是怎么认识的吗？你当时在店里忙着给客户打包，我一眼就看到了你手里那件蓝色的夹克。”\n\n“那个时候，我还在为我的上一次被快递员送花而伤心呢。”林薇说着，把照片翻到背面，“你得给我留个地址，下次我再来，顺便给你送点更长的。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 27,
+        "prompt_ms": 91.086,
+        "prompt_per_token_ms": 3.3735555555555554,
+        "prompt_per_second": 296.4231605296094,
+        "predicted_n": 373,
+        "predicted_ms": 9456.622,
+        "predicted_per_token_ms": 25.42102688172043,
+        "predicted_per_second": 39.33751396640365
+      },
+      "usage": {
+        "completion_tokens": 373,
+        "prompt_tokens": 27,
+        "total_tokens": 400,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d10",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一个甜甜的恋爱故事，主角的哥哥负责开车，顺便吐槽几句。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4224,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "“你这丫头，要学会把油门踩匀了，别老是开‘急刹车’。”\n\n陈晓薇捏着手里的保温杯，回头看了眼她哥哥张飞。他正全神贯注地盯着前路，右手紧紧挂在方向盘上，左脚压在油门上，右脚……嗯，正往右侧的内侧拐弯时，那小小的、带着点倔劲儿的脸又凑了过来。\n\n“我说了，你跟老娘的‘急刹车’比谁都快。”\n\n张飞猛地一抬手，从后视镜里瞅了过去。他嘴巴撇得像个小鬼，但眼底却透着一股子笑意：“还说？”\n\n“这可是三公里内，你一个拐弯，差点把我顶到路边。我跟你说了半小时，要不要听我劝？你那车一开就‘猛’，跟闹钟似的。”陈晓薇把保温杯往张飞的脸上怼了怼。\n“行了，别老是提这事儿。今晚咱去吃年糕，你别再跟我说你饿了，我给你挑排队位置。”\n\n张飞笑骂了一句，按下了转向灯。车子一晃，从一条窄巷拐进另一条稍微宽敞的街道。\n“行啦，人还没到呢。等你开完这趟，把你那小嘴也给我看清楚了。”\n\n陈晓薇把头扭到窗边。她没说话，只是在张飞的车前座上，轻轻蹭了蹭他的手臂。\n过了几秒，张飞的呼吸明显变重了。他回头一瞄，眼睛眯成了两条细缝，手里还捏着那根白色的塑料水瓶。\n\n“你今晚不给我做个‘驾驶安全教育’吗？”陈晓薇忽然叫停了车。\n\n张飞把手伸到车窗前，一把按住了她的手腕。他笑得有点僵硬：“不行。我跟你说，你跟老娘的口头教育，总有最后一句会让我上火。”\n“那好吧，”陈晓薇靠着车座，“等会儿咱们去吃年糕的时候，你给我把嘴巴塞回去。”\n\n张飞凑近她，用鼻尖抵了抵她的额角。他的嘴角微微翘起，像个说走就走的笑话。\n“行，我保证。但今晚的年",
+      "stop": "length",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 95.398,
+        "prompt_per_token_ms": 3.289586206896552,
+        "prompt_per_second": 303.9896014591501,
+        "predicted_n": 540,
+        "predicted_ms": 10477.558,
+        "predicted_per_token_ms": 19.43888311688312,
+        "predicted_per_second": 51.44328478067122
+      },
+      "usage": {
+        "completion_tokens": 540,
+        "prompt_tokens": 29,
+        "total_tokens": 569,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d11",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段现代爱情小说。男同事老周借走了一件重要的东西，闹出误会。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4225,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "我刚把我的新电脑和外接键盘从桌上拿下来，想去开一下会议，就看到老周正坐在我椅子上，手里还拿着我那条黑色的数据线。\n\n“你这老黄牛，把我桌上的‘神仙’给偷走了？”我一开口，他把头凑了过来，嘴里还含着我的键盘。“你是不是想让我去跟老板汇报一下？”\n\n“不是说哪儿个神仙？我那条黑色的数据线，是用来给你的电脑充电的。”\n“呃……我以为那是给你老外婆的。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 31,
+        "prompt_ms": 93.0,
+        "prompt_per_token_ms": 3.0,
+        "prompt_per_second": 333.3333333333333,
+        "predicted_n": 131,
+        "predicted_ms": 2982.712,
+        "predicted_per_token_ms": 22.943938461538462,
+        "predicted_per_second": 43.58449625709757
+      },
+      "usage": {
+        "completion_tokens": 131,
+        "prompt_tokens": 31,
+        "total_tokens": 162,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d12",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "来段爱情小说，开头写爸爸在家里修收音机。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4226,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "我把螺丝刀插进收音机的外壳里，往里一拨，它就响了。这声音听起来有点像风铃晃动。老张家的收音机不是好弄的。他拿个铁锤子敲着线头，又用那根细长的钳子去抠缝隙。我看着他，心里想：“你可真要命。”\n\n“不许碰，”他说，“别乱动。这可是宝贝。”\n\n“宝贝？”我把手缩了回去。他手里拿着的不是收音机，而是那个一小块被烤焦的布条。\n“这是我的‘宝’。”\n他想把我拉到一边，但我就知道，今晚不回家过夜了。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 24,
+        "prompt_ms": 77.643,
+        "prompt_per_token_ms": 3.235125,
+        "prompt_per_second": 309.1070669603184,
+        "predicted_n": 160,
+        "predicted_ms": 4644.819,
+        "predicted_per_token_ms": 29.21269811320755,
+        "predicted_per_second": 34.231689114258266
+      },
+      "usage": {
+        "completion_tokens": 160,
+        "prompt_tokens": 24,
+        "total_tokens": 184,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "device": "NVIDIA L40S"
+}

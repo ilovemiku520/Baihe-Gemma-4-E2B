@@ -2,11 +2,12 @@
 from pathlib import Path
 import contextlib, json, os, socket, subprocess, time, secrets, urllib.request, urllib.error
 HOME=Path(__file__).resolve().parent
-BASE=HOME/'model'/'gemma-4-E2B-it-Q4_K_M.gguf'
-ADAPTER=HOME/'model'/'baihe.gguf'
-SYSTEM="用简体中文创作百合小说。两位主角均为成年女性。遵守给出的视角和人物关系，用动作、对白和细节推进情节。仅输出小说正文。"
+BASE=HOME/'model'/'separate.gguf'
+ADAPTER=HOME/'model'/'opening.gguf'
+ATTENTION=HOME/'model'/'attention.gguf'
+BODY=0.31
 def turns(prompt):
-    return [{"role":"system","content":SYSTEM},{"role":"user","content":prompt.strip()}]
+    return [{"role":"user","content":prompt.strip()}]
 
 class Engine:
     def __init__(self,tuned=True,port=0):
@@ -22,7 +23,7 @@ class Engine:
               '--host','127.0.0.1','--port',self.url.rsplit(':',1)[1],'--offline','--no-webui','--no-agent',
               '--cache-ram','0','-np','1','-c','4096','-t','4','-ngl','0','-b','128','-ub','128',
               '--reasoning','off','--no-context-shift','--api-key',self.secret]
-        if tuned:args+=['--lora',str(ADAPTER)]
+        if tuned:args+=['--lora',str(ADAPTER),'--lora',str(ATTENTION)]
         env={k:v for k,v in os.environ.items() if not k.startswith(('MODAL_','LLAMA_','HF_'))}
         self.log=(HOME/'tmp'/('run-'+str(os.getpid())+'.log')).open('wb')
         self.p=subprocess.Popen(args,cwd=HOME,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0),
@@ -35,7 +36,7 @@ class Engine:
                     if self.get('/health')['status']=='ok':break
                 except (OSError,TimeoutError):time.sleep(.4)
             else:raise TimeoutError('The model did not load in time.')
-            if tuned and len(self.get('/lora-adapters'))!=1:raise RuntimeError('Adapter did not load.')
+            if tuned and len(self.get('/lora-adapters'))!=2:raise RuntimeError('Adapter did not load.')
         except BaseException:
             self.close()
             raise
@@ -50,25 +51,48 @@ class Engine:
         self.log.close()
     def __enter__(self):return self
     def __exit__(self,*args):self.close()
-    def stream(self,prompt,scale=1.0,limit=900,seed=None,temperature=.74):
-        data={'model':'gemma4-baihe','messages':turns(prompt),'stream':True,'max_tokens':limit,
-              'temperature':temperature,'top_p':.92,'top_k':48,'repeat_penalty':1.075,
-              'chat_template_kwargs':{'enable_thinking':False},'seed':seed if seed is not None else secrets.randbelow(2**30)}
-        if self.tuned:data['lora']=[{'id':0,'scale':scale}]
-        req=urllib.request.Request(self.url+'/v1/chat/completions',json.dumps(data).encode(),
+    def send(self,route,body):
+        req=urllib.request.Request(self.url+'/'+route,json.dumps(body).encode(),
               {'Content-Type':'application/json','Authorization':'Bearer '+self.secret})
+        return self.opener.open(req,timeout=360)
+    def request(self,route,body):
+        with self.send(route,body) as r:return json.load(r)
+    def stream(self,prompt,scale=1.0,limit=1200,seed=None,temperature=.45,continuing=False):
+        seed=seed if seed is not None else secrets.randbelow(2**30)
+        msgs=turns(prompt)
+        template=self.request('apply-template',dict(messages=msgs,chat_template_kwargs={"enable_thinking":False}))['prompt']
+        tokens=self.request('tokenize',dict(content=template,add_special=True,parse_special=True))['tokens']
+        cfg=dict(temperature=temperature,top_p=.92,top_k=48,repeat_penalty=1.025,dry_multiplier=.85,dry_allowed_length=5,dry_penalty_last_n=384,dry_base=1.75,cache_prompt=False,return_tokens=True)
         self.finish=None
-        try:
-            with self.opener.open(req,timeout=300) as r:
-                for line in r:
-                    if not line.startswith(b'data: '):continue
-                    if line.strip()==b'data: [DONE]':break
-                    item=json.loads(line[6:])
-                    if item.get('error'):raise RuntimeError(str(item['error']))
-                    if not item.get('choices'):continue
-                    c=item['choices'][0]
-                    if c.get('finish_reason'):self.finish=c['finish_reason']
-                    if c.get('delta',{}).get('content'):yield c['delta']['content']
-        except urllib.error.HTTPError as e:
-            raise RuntimeError(e.read().decode('utf8','replace')[:400]) from e
-
+        self.record=dict(request=dict(messages=msgs,seed=seed,max_tokens=limit),requests=[],timings=[],tokens=[])
+        def weights(head,body):
+            if self.tuned:return [dict(id=0,scale=head*scale),dict(id=1,scale=body*scale)]
+            return []
+        if self.tuned and scale and not continuing:
+            first=dict(**cfg,prompt=tokens,seed=seed,n_predict=min(9,limit),lora=weights(1.,.495))
+            opening=self.request('completion',first)
+            self.record['requests'].append(first)
+            self.record['tokens'].append(opening['tokens'])
+            self.record['timings'].append(opening['timings'])
+            yield opening['content']
+            if opening['stop_type']!='limit' or len(opening['tokens'])>=limit:
+                self.finish='length' if opening['stop_type']=='limit' else 'stop'
+                return
+            tokens=tokens+opening['tokens']
+            limit-=len(opening['tokens'])
+            seed+=100000
+        body=dict(**cfg,prompt=tokens,seed=seed,n_predict=limit,lora=weights(.20 if not continuing else 0.,BODY),stream=True)
+        self.record['requests'].append(body)
+        emitted=[]
+        self.record['tokens'].append(emitted)
+        with self.send('completion',body) as r:
+            for line in r:
+                if not line.startswith(b'data: '):continue
+                if line.strip()==b'data: [DONE]':break
+                item=json.loads(line[6:])
+                if item.get('error'):raise RuntimeError(str(item['error']))
+                emitted.extend(item.get('tokens') or [])
+                if item.get('stop'):
+                    self.finish='length' if item['stop_type']=='limit' else 'stop'
+                    self.record['timings'].append(item['timings'])
+                if item.get('content'):yield item['content']

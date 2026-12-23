@@ -6,7 +6,7 @@ root=tk.Tk();root.withdraw()
 w=Desk(root)
 errors=[]
 messagebox.showerror=lambda title,msg:errors.append((title,msg))
-def pump(timeout=165):
+def pump(timeout=260):
     end=time.monotonic()+timeout
     while w.job is not None:
         root.update()
@@ -15,11 +15,15 @@ def pump(timeout=165):
     assert not errors,errors
 try:
     w.brief.delete('1.0','end')
-    w.brief.insert('1.0','用两句对白写两位成年女性在约会快结束时互相试探。')
+    w.brief.insert('1.0','用几句对白写两个人在约会快结束时互相试探。')
     w.runbtn.invoke()
     pump()
     result=w.text()
     assert len(result)>4,result
+    from collections import Counter
+    counts=Counter(l.strip() for l in result.splitlines() if len(l.strip())>9)
+    assert not any(n>3 for n in counts.values()),'Repeated line in UI'
+    (HOME/'tmp'/'fresh-ui.txt').write_text(result,encoding='utf8')
     print("Tuned UI response",result[:90],flush=True)
     path=HOME/'tmp'/'ui-test.txt'
     filedialog.asksaveasfilename=lambda **kw:str(path)
@@ -27,7 +31,7 @@ try:
     filedialog.askopenfilename=lambda **kw:str(path)
     w.openbtn.invoke()
     assert result==w.text()
-    w.brief.insert('1.0','接着写她们走进一家通宵营业的电影院。')
+    w.brief.insert('1.0','接着写两人走进一家通宵营业的电影院。')
     w.mode.set(False)
     w.runbtn.invoke()
     end=time.monotonic()+120

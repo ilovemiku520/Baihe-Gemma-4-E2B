@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-24",
+  "runtime": "llama.cpp b13656, local CPU, 4 threads, 4096 context",
+  "base": "separate.gguf",
+  "adapter_sha256": "604b72327fc139a896cc4ffccc08262bb13b6727b87167cd1e3b02ef3b620ce9",
+  "request": {
+    "model": "gemma4-baihe",
+    "messages": [
+      {
+        "role": "user",
+        "content": "请写一个关于恋爱的短故事，开头出现一只走失的猫。"
+      }
+    ],
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "temperature": 0.45,
+    "top_p": 0.92,
+    "top_k": 48,
+    "repeat_penalty": 1.025,
+    "dry_multiplier": 0.85,
+    "dry_allowed_length": 5,
+    "dry_penalty_last_n": 384,
+    "dry_base": 1.75,
+    "seed": 7763,
+    "max_tokens": 900,
+    "lora": [
+      {
+        "id": 0,
+        "scale": 1.0
+      }
+    ],
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "finish_reason": "stop",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 26,
+    "prompt_ms": 189.412,
+    "prompt_per_token_ms": 7.2850769230769234,
+    "prompt_per_second": 137.26691022744072,
+    "predicted_n": 602,
+    "predicted_ms": 49186.658,
+    "predicted_per_token_ms": 81.84136106489186,
+    "predicted_per_second": 12.218760624070047
+  },
+  "usage": {
+    "completion_tokens": 602,
+    "prompt_tokens": 26,
+    "total_tokens": 628,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "output": "林瑶和她的女友宋薇在一家老旧的咖啡馆里坐着，她翻着一本泛黄的诗集，而宋薇则专心致志地看着她。她们的恋爱已经走过了蜜月期，进入了一种安静、默契的日常。\n\n“你真喜欢这种味道？”宋薇轻轻问，指了指桌上那杯浓郁的黑咖啡，“我以为你更喜欢清淡一点的。”\n\n林瑶笑了笑，抬手摸了摸她鬓角的一缕发丝。“我喜欢一切都浓郁，就像我喜欢你。”\n\n她们的恋爱始于一个雨夜。那时她们刚认识，林瑶在街边看书，一双湿漉漉的眼睛里映着路灯的光。她当时正抱着一只浑身湿透、瑟瑟发抖的黑猫。猫咪被雨淋湿了毛发，蜷缩在树下，一动不动。\n\n林瑶没有立刻抱起它，只是静静地看着它。等她走远，猫咪才慢慢地抬起头，那双眼睛里带着一种近乎绝望的依赖。\n\n“它叫‘黑影’，”那时宋薇说，“它看起来就像是迷路了。”\n\n林瑶当时没有说话，只是轻轻抱起它。猫咪很轻，但那种湿冷的感觉却让她心头一颤。她把它带回家，给它取了个名字，名叫“夜”。\n\n从那天起，她们的日常里多了一份安静的重量。夜是她们的“见证者”，它不说话，却总是在她们需要的时候，用它那双琥珀色的眼睛，默默地确认她们的陪伴。\n\n后来，夜学会了在她们的沙发上睡，学会了在她们翻书时，轻轻蹭着她们的脚踝。它不再是走失的流浪猫，而是她们生活的一部分。\n\n“你今天看起来有点累，”宋薇突然开口，“是不是又在想工作的事情？”\n\n林瑶放下书，把头靠在椅背上，看着窗外。她们的恋爱并没有因为岁月而褪色，反而像陈年的红酒，越品越醇厚。她们不再需要用言语去证明彼此的爱意，因为她们知道，即便世界再喧嚣，只要她们能找到一个角落，让“黑影”依偎着她们，一切就都足够了。\n\n林瑶伸出手，轻轻抚摸着夜柔软的脊背。夜舒服地眯起了眼睛，像是在说：‘我们很好。’\n\n她们没有去谈论未来，也没有去规划下一个周末的行程。她们只是静静地坐着，让咖啡的余温慢慢散去，让她们的呼吸，与夜的轻微喘息，一同填满了这个下午的宁静。",
+  "local_client": {
+    "startup_ns": 3020062700,
+    "request_to_first_visible_text_ns": 260300400,
+    "request_ns": 49447202700
+  },
+  "server_log": [
+    "0.52.401.695 I slot print_timing: id  0 | task 1 | prompt eval time =     189.41 ms /    26 tokens (    7.29 ms per token,   137.27 tokens per second)",
+    "0.52.401.705 I slot print_timing: id  0 | task 1 |        eval time =   49186.66 ms /   602 tokens (   81.84 ms per token,    12.22 tokens per second)",
+    "0.52.401.708 I slot print_timing: id  0 | task 1 |       total time =   49376.07 ms /   628 tokens"
+  ]
+}

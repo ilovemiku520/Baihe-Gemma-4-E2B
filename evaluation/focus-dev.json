@@ -1,0 +1,524 @@
+{
+  "model": "focus",
+  "sha256": "7ab6e9430167b414cbff70c8c6715cc7812b584640d3e5ee1bc1a5a14bf505c5",
+  "scale": 1.0,
+  "results": [
+    {
+      "id": "d01",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段三百字左右的现代爱情小说。故事从一家即将打烊的便利店开始。只写正文。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 14283,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "赵琳把最后的冰柜合上，又摸了摸窗户上的黑漆。她心里直惦记林秋。两个月前，林秋辞职去北极做科研，说要赶在春节前回来。这次没回来。那天傍晚，便利店门口的保安站着说话，他身后的女人刚从一辆黑色越野车里下来。\n\n“她叫林秋。”保安把名片递给赵琳。\n赵琳接过，指头碰上烫手的温度。\n“行吧，”她骂了一句，“你先别动我女友的零食箱。”\n\n林秋手里提着个保温袋，嘴巴紧抿着。一开口，声音里带着沙哑的喘息：“我女朋友是不是该回家了？”\n\n赵琳把钱放到收银台下，没说话。\n林秋侧身，从后备箱里拿出一个小小的黑色行李箱，放在门口的灯下。\n“她给我带了一个三寸头。”\n“这哪是三寸头？”\n“她的头发比你还长。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 429.907,
+        "prompt_per_token_ms": 12.283057142857142,
+        "prompt_per_second": 81.41295675576346,
+        "predicted_n": 234,
+        "predicted_ms": 5167.267,
+        "predicted_per_token_ms": 22.177111587982832,
+        "predicted_per_second": 45.09153484811217
+      },
+      "usage": {
+        "completion_tokens": 234,
+        "prompt_tokens": 35,
+        "total_tokens": 269,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d02",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "来个短篇爱情故事，写一个人吃醋，别用吃醋这两个字。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4216,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "沈榆端着碗走近客厅。林青娘正蹲在沙发上给儿子喂饼干。她刚从厨房探头进门，看到那块被拆开的牛肉干放在茶几上。\n\n“怎么还没吃完？”沈榆问。\n\n“先放着。”林青娘把饼干收起来，抬头看了沈榆一眼，“你妈今天不来，我找了俩人一起去趟超市，买点零食。”\n\n“她今天在医院做义工，”沈榆说，“我上周才让她开完那个会。”\n\n林青娘伸手想摸她的手。沈榆避开了。她从西装外套口袋里摸出半条香肠，又给儿子撕了一小块。\n“你吃什么？”\n“肉干。”她说。\n“怎么不先给我吃？”\n\n“我等你的。”林青青娘把那块牛肉干塞到沈榆手里，“等你去超市买回来。”\n\n沈榆走在门口，一路上想都没想就给她的闺蜜打电话。结果电话那头的人问“你今天吃啥？”，沈榆才想起来，嘴里还叼着另一根香肠。\n“我没吃，”她说，“我正等着去趟超市。”\n\n林青娘把碗往她面前一推。沈榆咬了一口，嚼得满脸皱起。\n“这么香？”\n“是啊，”林青娘说，“你昨天晚上给我烤的那个大蒜面包，我买回来。”\n\n沈榆嚼完，把剩下的半根香肠塞到嘴里。她没看林青娘，直接往外走了。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 28,
+        "prompt_ms": 432.692,
+        "prompt_per_token_ms": 15.453285714285714,
+        "prompt_per_second": 64.71115712793396,
+        "predicted_n": 356,
+        "predicted_ms": 8394.489,
+        "predicted_per_token_ms": 23.64644788732394,
+        "predicted_per_second": 42.28964979285815
+      },
+      "usage": {
+        "completion_tokens": 356,
+        "prompt_tokens": 28,
+        "total_tokens": 384,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d03",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段久别重逢的恋爱小说，地点是空无一人的候机厅。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4217,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "李雪一眼就看到了她女朋友周慧，在机场候机厅的角落里像个雕塑一样坐着。她想骂人，但嘴巴像是被胶水粘在了脸上，半晌才走过去。\n\n“你真不打算走了？”周慧抬眼看了看她，又侧了侧头。\n“我明天要飞到伦敦，你这趟是第一趟。”\n“我们俩都坐直飞，一路上都要过安检，”李雪说，“我怕我把你的行李塞进我的鞋里。”\n\n周慧笑了，笑起来眼角还带着一点湿意。“别急，我先帮你带一个伞。等你空了，咱们再买一辆二等座。”\n“你哪有钱？”\n“找人给你搭个车。”\n\n李雪把行李箱推到角落里，从行李箱里掏出她的红布鞋，塞进了周慧的脚上。这双鞋是她女朋友让她给她带的“开光”鞋。\n\n“坐吧。”\n周慧站起来，从头顶的吊灯上拿下一块备用电池，换上空地上的另一颗充电电池。\n“你把你的行李箱放哪儿？”\n“我看着它去看看能不能搭上你。”\n\n李雪走到柜台前，她女朋友的行李箱被架在两张椅子之间，像一张等待着被拉开的红毯。\n周慧拿起她的伞，又把另一边给插进了一个空位。\n“我听说香港那边的机场有私人专线。”\n“你别给我说这种话。”\n\n李雪看着她女朋友走上飞机，眼尾泛起一层湿意。脚上的鞋子已经被蹭得有点脏了。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 436.522,
+        "prompt_per_token_ms": 15.05248275862069,
+        "prompt_per_second": 66.43422324648013,
+        "predicted_n": 378,
+        "predicted_ms": 9056.265,
+        "predicted_per_token_ms": 24.021923076923077,
+        "predicted_per_second": 41.62864050466721
+      },
+      "usage": {
+        "completion_tokens": 378,
+        "prompt_tokens": 29,
+        "total_tokens": 407,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d04",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "请以一个动作开头，写一段古风言情，约两百字。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4218,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "一根细长的竹签插进她的耳廓，把她整个人往后扯了半寸。玉筝听见那声轻响，抬手摸了摸左侧的鬓发，那里没有针孔，只有一小片红痣。她垂下眼帘，正对着院里长得高高的芙蓉枝，那枝上还挂着两颗青涩的果子。\n\n“你把她拿下来。”方染说。\n玉筝把手从鬓发上移开，转而拉了拉另一侧竹签，插进左侧耳廓的针孔里。尖锐的痒意瞬间席卷而来，一根细长的竹签从她的耳廓里钻了出来，探到她脖颈上最嫩的一寸皮肤。\n\n“你还记得我为你织的那件衣服吗？”方染问。\n玉筝不说话，把手按在胸前，轻轻地扯了扯那件白色的纱罗。一根竹签从她的耳廓里钻出来，插进她脖颈上最嫩的一寸皮肤，又从那一侧的针孔里探了出来。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 27,
+        "prompt_ms": 453.524,
+        "prompt_per_token_ms": 16.797185185185185,
+        "prompt_per_second": 59.53378432012419,
+        "predicted_n": 246,
+        "predicted_ms": 5444.233,
+        "predicted_per_token_ms": 22.22135918367347,
+        "predicted_per_second": 45.001747720937
+      },
+      "usage": {
+        "completion_tokens": 246,
+        "prompt_tokens": 27,
+        "total_tokens": 273,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d05",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "给我一段恋爱轻喜剧，结尾有一个小反转。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4219,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "杨柳第一次和刘晓敏吵架，不是因为她女朋友叫她的名字，而是因为女方在电话里说：“你那个花名，是‘李头’。”\n\n“我叫杨柳，”杨柳清了清嗓子，“你跟我说你姐姐姓陈，还把她的名字写成‘陈姐’。”\n\n刘晓敏气得咬牙切齿。她以为自己成功地让杨柳在两个女友之间翻了身，可当她听见杨柳说“李头”时，她才明白什么叫真正的反转。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 21,
+        "prompt_ms": 456.214,
+        "prompt_per_token_ms": 21.72447619047619,
+        "prompt_per_second": 46.03102929765417,
+        "predicted_n": 123,
+        "predicted_ms": 2788.396,
+        "predicted_per_token_ms": 22.85570491803279,
+        "predicted_per_second": 43.75275247848584
+      },
+      "usage": {
+        "completion_tokens": 123,
+        "prompt_tokens": 21,
+        "total_tokens": 144,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d06",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段关于告白的小说，穿插几句方言。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4220,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "杨晓辞把头埋进枕头里，心跳得跟打鼓似的。她没睡着，就听见妻子吴佳在厨房忙活。那声音一听，像有声波往肚子里灌。\n\n“你家小姑子是不是又来找我借钱？” 吴佳的声音带着浓重的江城口音，方言里特有的那点尾音，听着就让人心头一紧。\n“不，她跟我说要给我买个新包。” 杨晓辞猛地坐起来，一把拉过床头柜上的手机，给闺蜜王芳发了个语音：“你快来我家看看，我媳妇又要给她小姑子借钱了。”\n\n电话那头传来一阵哄笑。\n“小姑子是想买一箱猪油，她家刚吃完年夜饭就去买。” 杨晓辞把手机放回去，没等吴佳说完。她知道自己这话有多扎心。\n“你是不是又犯愁了？” 吴佳问。\n“哪有我犯愁，”杨晓辞说，“我跟她说，要用钱去买个新包，一箱猪油的钱还不够。”\n\n接下来的两个月，杨晓辞和吴佳就再没见过面。她的手机总是响个不停，是她小姑子刘红的电话。\n“嫂子，你家小姑子想借我五千块钱。她说这是给媳妇买一个包。” 刘红的声音在电话里带着哭腔。\n杨晓辞听完，叹了口气：“说吧，要不我送个新包给她？”\n“不行，嫂子。她上门来一箱猪油，才好。”\n\n刘红的母亲是老梁，家里穷得连墙脚都带泥巴。她刚把婆婆叫出来，杨晓辞就赶了过来。\n“你拿钱去买包吧，” 杨晓辞说，“我给你买个新包。”\n老梁面无表情地看了会儿，然后从兜里掏出五张百元钞票，塞到了刘红手里：“够了。”\n\n那次杨晓辞没去楼下接吴佳。她直接给吴佳的闺蜜王芳发了一条微信：你家小姑子说想借钱买包，我给你买个新包。\n“嫂子，你真能办到？” 王芳问。\n“行啊，” 杨晓辞回道，“我媳妇就去接她",
+      "stop": "length",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 24,
+        "prompt_ms": 458.965,
+        "prompt_per_token_ms": 19.123541666666664,
+        "prompt_per_second": 52.29156907389452,
+        "predicted_n": 540,
+        "predicted_ms": 12860.361,
+        "predicted_per_token_ms": 23.859667903525047,
+        "predicted_per_second": 41.91173171577376
+      },
+      "usage": {
+        "completion_tokens": 540,
+        "prompt_tokens": 24,
+        "total_tokens": 564,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d07",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段异地恋的故事。以一通打错的电话开场。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4221,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "“我跟你说，我妈又买了个新手机。”\n张梅娘挂了电话，把手放回枕头下。听筒里传来一个女声，声音甜得像蜜，却带着点不耐烦：“你妈买了什么？”\n\n“她给小青录视频。”\n“哦，她给你发红包了。”\n“她叫你老公打个电话问问我女儿的代号。”\n“你跟我说‘爱上’这三个字，她就给你报了个班。她正准备去听一堂课呢。”\n\n张梅娘挂了电话，把手放回枕头下。听筒里传来一个女声，声音甜得像蜜，却带着点不耐烦：“你妈买了什么？”\n\n“她给小青录视频。”\n“哦，她给你发红包了。”\n“她叫你老公打个电话问问我女儿的代号。”\n“你跟我说‘爱上’这三个字，她就给你报了个班。她正准备去听一堂课呢。”\n\n张梅娘没理会那头电话。她把手机扔在床上，起身冲到厨房，打开冰箱。里面放着半袋冷藏的豆腐，和一盒一斤重的自制火锅料。\n她知道，自己要等小青来接她了。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 26,
+        "prompt_ms": 462.046,
+        "prompt_per_token_ms": 17.771,
+        "prompt_per_second": 56.27145349164369,
+        "predicted_n": 292,
+        "predicted_ms": 6563.316,
+        "predicted_per_token_ms": 22.554350515463916,
+        "predicted_per_second": 44.33734411081228
+      },
+      "usage": {
+        "completion_tokens": 292,
+        "prompt_tokens": 26,
+        "total_tokens": 318,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d08",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段暧昧期的心动，背景是近未来，只给小说正文。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4222,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "她把咖啡杯放在桌上，又想去拿那个插在墙上的平板。那人说，能帮她找回失踪的钥匙，要先陪她一起喝完这杯。\n\n“你现在没时间吃饭了。”林清言把手伸到柳卿柔的手里，轻轻捏住她的指尖。柳卿柔已经把咖啡连喝完，剩下半杯凉掉在桌上。\n“我今天去看了个旧货市场。”她说，“她给我找回了一套钥匙。但那家店的店主跟我说，这房子要卖了。”\n柳清柔抬眼，直勾勾地看着她：“你跟她的事情，我可不插手。”\n林清言笑起来，把手指从柳卿柔手里抽出来，又往里伸进去。\n“她还想给我买点儿东西。”\n“哪样？”\n“一瓶她常喝的啤酒。”\n柳卿柔盯着她看，眉梢微挑。\n“你问我，要不要去。”\n林清言把手拿开：“我不想让你跟我一起去。”\n“我陪你走。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 28,
+        "prompt_ms": 464.92,
+        "prompt_per_token_ms": 16.604285714285716,
+        "prompt_per_second": 60.22541512518283,
+        "predicted_n": 250,
+        "predicted_ms": 5574.88,
+        "predicted_per_token_ms": 22.389076305220883,
+        "predicted_per_second": 44.66463852136727
+      },
+      "usage": {
+        "completion_tokens": 250,
+        "prompt_tokens": 28,
+        "total_tokens": 278,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d09",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段爱情小说。有个男快递员把一束花送到了隔壁。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4223,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "陆东把那束玫瑰花放在了楼下，说要给女伴过生日。他想让女朋友李雪给她买个惊喜，但她没去。\n\n“你是不是忘了我生日？”李雪站在门口，手里还拿着一根白色的棉花。\n\n“我忘了。”陆东递给她一张写着“生日快乐”的卡片。“你不用等我了。”\n\n“别走。”李雪拉住他。“我们一起去买。”\n“怎么？你要和我一起去看那群老太太过生日？”\n“我不是说送花吗？”\n“哪有？”陆东把手插进裤兜里，“我来送。你给我找个女朋友，我给你挑。”\n\n李雪愣住了。她从不玩这种游戏。\n“好，那我先去买。”\n\n陆东等了半小时，才带着一束更红的玫瑰和一只小小的、还没开花的樱桃树回来。\n“看，这花比上次的还大。”\n“你送我朋友的。”\n“不，我送你女朋友的。”\n李雪看着那棵小树，笑起来眼角有泪光。“这花可不适合你。”\n\n陆东收了回去，她一脚踢翻了。\n“你得给我买一束别的。”\n“我来。”\n李雪说：“我从邻居家借了一把青草，给你插在门口。”\n“不香。”\n“去吧。”\n陆东没追上去。他站在楼下，看着她用手套小心翼翼地把那束白色的棉花插进门缝里。\n\n接下来的一个星期，李雪每天都给陆东送一束玫瑰，每次都让她朋友买的。但每次都只留了单根。\n“你是不是想让我给你挑？”\n“我给她买了。”\n“她说那花太白了，没法拿去见长辈。”\n“还不行吗？”\n\n上周，李雪把陆东送来的玫瑰花一刀切开，插进地里。\n“走吧，我给你的女朋友买一束。”\n陆东点头，背上她借来的伞，等了半小时才回来。\n他手里提着一篮子白色的棉花，递给李雪。“你送我女朋友的。”\n李雪接过来，把花插进门缝里。\n“这可不行。”\n陆东站直了身体，“你给我送一个。”\n\n那天晚上",
+      "stop": "length",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 27,
+        "prompt_ms": 89.288,
+        "prompt_per_token_ms": 3.3069629629629627,
+        "prompt_per_second": 302.39225875817584,
+        "predicted_n": 540,
+        "predicted_ms": 11911.059,
+        "predicted_per_token_ms": 22.09843970315399,
+        "predicted_per_second": 45.252063649420265
+      },
+      "usage": {
+        "completion_tokens": 540,
+        "prompt_tokens": 27,
+        "total_tokens": 567,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d10",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一个甜甜的恋爱故事，主角的哥哥负责开车，顺便吐槽几句。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4224,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "“你女朋友现在在车里？我刚从她家里接回来。”陈妍把张琳扔到副驾驶上。\n\n张琳闻了闻这股香水味，又一顿骂：“你那姑娘今天怎么不带她家孩子？你说她要赶着去送闺蜜结婚呢？”\n“你去问问她，说我妈身体不太好，不能再接人下班。”陈妍把车开到朋友的楼下。\n\n张琳在门口和刚从车里下来叫一辆出租车的人对视了一眼。司机看她俩的脸都快挤在一起了，摇摇头，说“小美女，你女朋友今天怎么不带你？”\n“我妈身体不太好，不能再接人下班。”陈妍把张琳扔到副驾驶上。\n\n刚从车里下来叫一辆出租车的人看她俩的脸都快挤在一起了，摇摇头，说“小美女，你女朋友今天怎么不带你？”\n“我妈身体不太好，不能再接人下班。”陈妍把张琳扔到副驾驶上。\n\n张琳在门口和刚从车里下来叫一辆出租车的人对视了一眼。司机看她俩的脸都快挤在一起了，摇摇头，说“小美女，你女朋友今天怎么不带你？”\n“我妈身体不太好，不能再接人下班。”陈妍把张琳扔到副驾驶上。\n\n“你问问你女朋友，为什么这么晚才来？”司机听了这句又开了一句。\n“她今天下午才给我打电话，说想去你家看她的新媳妇。”陈妍笑得眼睛都眯起来了。\n\n小女子把手机塞进闺蜜的手里，等到了车门打开的那个晚上，她抱着女友哭了好久，后来女朋友从酒店回来，也带了两个朋友。\n“你们知道吗？”张琳问陈妍，“我女友新媳妇是八年前的。”\n“你别说太伤心。”陈妍把张琳送上楼，她和她的女朋友一起开着车回家，刚好看到一个一辆小小的自行车在路边等她们。\n\n“阿姨，能不能帮我们载个车？”张琳问那辆自行车上的大妈。\n大妈头也不抬地说：“我儿子是骑这种车的。”\n陈妍把车开到她家楼下，上楼时，她的女友坐在后座，手里拿着一瓶水。她把车",
+      "stop": "length",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 66.752,
+        "prompt_per_token_ms": 2.3017931034482757,
+        "prompt_per_second": 434.4439117929051,
+        "predicted_n": 540,
+        "predicted_ms": 10219.613,
+        "predicted_per_token_ms": 18.960320964749535,
+        "predicted_per_second": 52.741723194410596
+      },
+      "usage": {
+        "completion_tokens": 540,
+        "prompt_tokens": 29,
+        "total_tokens": 569,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d11",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段现代爱情小说。男同事老周借走了一件重要的东西，闹出误会。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4225,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "“我把这件东西藏在我的裙子下面。”罗洁说。\n\n她等了三分钟，还是没有看到那条羊毛袜。最后她只找到她的上司张晓敏。\n\n“你上次带的那个手电筒，”张晓敏一开口就带着哭腔，“我找了半天了。”\n\n罗洁把手电筒递给她。这东西是她从一个黑市老妇那里买来的，能照亮黑暗里藏着的秘密。\n“我给你看。”罗洁把手电筒对准了自己的裙子。\n张晓敏的眼泪掉了下来，“你是不是想偷我的东西？”\n\n罗洁闭上眼。她以为那件东西是她的，但现在看来，它绝对是别人的。\n“你告诉我，”张晓敏擦了擦眼泪，声音有点沙哑，“我刚才把手电筒藏到你的裙子下面。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 31,
+        "prompt_ms": 98.256,
+        "prompt_per_token_ms": 3.169548387096774,
+        "prompt_per_second": 315.5023611789611,
+        "predicted_n": 197,
+        "predicted_ms": 5351.849,
+        "predicted_per_token_ms": 27.305352040816327,
+        "predicted_per_second": 36.622856885536194
+      },
+      "usage": {
+        "completion_tokens": 197,
+        "prompt_tokens": 31,
+        "total_tokens": 228,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d12",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "来段爱情小说，开头写爸爸在家里修收音机。"
+          }
+        ],
+        "max_tokens": 540,
+        "seed": 4226,
+        "temperature": 0.74,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "小雅从一堆旧零件里挑出个圆柱形小盒子，像个老式收音机。她用螺丝刀拆开一个接头，发现里面是一串金丝线和一块磨损的铜板。她把这俩拼起来，对着电台听了一阵子，声音嘶哑，带着一种沙哑的、很旧的腔调。\n\n“妈，”小雅问，“你跟你娘吵架的时候，是开收音机吗？”\n“不，”老太太说，“我找人修。”\n“她跟那个女人吵架，不是因为争风吃醋。”\n“她是因为那女人要搬走家里的旧家具。”\n\n小雅把零件收好。半小时后，她的爸爸从院子里跑回来，手里还捏着一罐啤酒。他把椅子推到客厅中央，坐下来，给自己倒了半瓶酒，然后对她说：“你那个女朋友，是不是跟我吵架？”\n“我不知道。”\n“去问问她。这玩意儿听起来像个爱听人说话的。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 24,
+        "prompt_ms": 79.141,
+        "prompt_per_token_ms": 3.297541666666667,
+        "prompt_per_second": 303.25621359345973,
+        "predicted_n": 233,
+        "predicted_ms": 6246.785,
+        "predicted_per_token_ms": 26.925797413793102,
+        "predicted_per_second": 37.13910435528036
+      },
+      "usage": {
+        "completion_tokens": 233,
+        "prompt_tokens": 24,
+        "total_tokens": 257,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "device": "NVIDIA L40S"
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-23",
+  "runtime": "llama.cpp b13656, local CPU, 4 threads, 4096 context",
+  "base": "separate.gguf",
+  "adapter_sha256": "d194b61dda41147734ebd92926a4599dd6bda75875099136281fff228d92c40a",
+  "request": {
+    "model": "gemma4-baihe",
+    "messages": [
+      {
+        "role": "user",
+        "content": "写个爱情故事，主人公的哥哥帮忙照看花店，约两百字。"
+      }
+    ],
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "temperature": 0.45,
+    "top_p": 0.92,
+    "top_k": 48,
+    "repeat_penalty": 1.015,
+    "seed": 8597,
+    "max_tokens": 900,
+    "lora": [
+      {
+        "id": 0,
+        "scale": 1.0
+      }
+    ],
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "finish_reason": "stop",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 28,
+    "prompt_ms": 233.182,
+    "prompt_per_token_ms": 8.32792857142857,
+    "prompt_per_second": 120.07787908157577,
+    "predicted_n": 192,
+    "predicted_ms": 13105.257,
+    "predicted_per_token_ms": 68.6139109947644,
+    "predicted_per_second": 14.574304036921976
+  },
+  "usage": {
+    "completion_tokens": 192,
+    "prompt_tokens": 28,
+    "total_tokens": 220,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "output": "林瑶和她的女友宋妍在花店里逛累了，想找个安静的角落坐下。她哥哥陈悦已经接手了花店，每天都忙得脚不沾地。\n\n“你别管她们了，我来。”陈悦推开一扇小门，里面是她自己布置的角落，空气里弥漫着泥土和玫瑰的清香。\n\n林瑶和宋妍一怔。陈悦平日里总是忙着处理订单，从没给她们留过空位。\n\n“我来陪你们。”陈悦轻声说，眼神里带着一丝不易察觉的温柔。\n\n那天下午，陈悦为她们沏了一壶热茶，然后安静地听她们聊起彼此的未来。在花店的暖光下，她们发现，原来爱可以像花一样，悄无声息地开出最美的姿态。",
+  "local_client": {
+    "startup_ns": 3846782600,
+    "request_to_first_visible_text_ns": 235988700,
+    "request_ns": 13341451900
+  },
+  "server_log": [
+    "0.17.104.663 I slot print_timing: id  0 | task 1 | prompt eval time =     233.18 ms /    28 tokens (    8.33 ms per token,   120.08 tokens per second)",
+    "0.17.104.672 I slot print_timing: id  0 | task 1 |        eval time =   13105.26 ms /   192 tokens (   68.61 ms per token,    14.57 tokens per second)",
+    "0.17.104.675 I slot print_timing: id  0 | task 1 |       total time =   13338.44 ms /   220 tokens"
+  ]
+}

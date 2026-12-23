@@ -5,8 +5,8 @@ import numpy as np
 from safetensors.numpy import load_file
 root=Path(__file__).resolve().parent
 model=root/'model'
-adapter=model/'baihe.gguf'
-base=model/'gemma-4-E2B-it-Q4_K_M.gguf'
+adapter=model/'attention.gguf'
+base=model/'separate.gguf'
 def header(file):
     with file.open('rb') as f:
         def number(code):
@@ -40,9 +40,9 @@ m,b,_=header(base)
 a,t,offset=header(adapter)
 assert a['general.architecture']==m['general.architecture']=='gemma4'
 assert a['general.type']=='adapter' and a['adapter.type']=='lora'
-cfg=json.loads((root/'adapter_config.json').read_text())
+cfg=json.loads((root/'training/weights/anchor/adapter_config.json').read_text())
 assert a['adapter.lora.alpha']==cfg['lora_alpha']
-ref=load_file(str(root/'adapter_model.safetensors'))
+ref=load_file(str(root/'training/weights/anchor/adapter_model.safetensors'))
 seen=set()
 with adapter.open('rb') as f:
     for k,v in ref.items():
@@ -59,6 +59,17 @@ with adapter.open('rb') as f:
 assert set(t)==seen
 print('Mapped attention adapter tensors:',len(seen))
 print('All shapes agree with the installed GGUF base and all values agree with the PEFT file after float16 conversion.')
-for path in [adapter,root/'adapter_model.safetensors',base]:
+for path in [adapter,root/'training/weights/anchor/adapter_model.safetensors',base]:
     with path.open('rb') as f: print(hashlib.file_digest(f,'sha256').hexdigest(),path.name)
 
+
+h,t,offset=header(model/'opening.gguf')
+assert h['general.architecture']=='gemma4' and h['adapter.lora.alpha']==12 and len(t)==2
+with (model/'opening.gguf').open('rb') as f:
+    for suffix,expected in [('a',[12,b['output.weight'][0][1]]),('b',[b['output.weight'][0][0],12])]:
+        shape,ty,loc=t['output.weight.lora_'+suffix]
+        assert shape==expected and ty==1
+        f.seek(offset+loc)
+        mat=np.frombuffer(f.read(2*shape[0]*shape[1]),dtype='<f2').reshape(shape)
+        assert np.isfinite(mat).all() and np.any(mat!=0.)
+print('Verified both output-projection matrices')

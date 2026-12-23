@@ -1,0 +1,113 @@
+{
+  "base-dev": {
+    "explore": true,
+    "labels": "H H H H H H H U H U U U"
+  },
+  "old-dev": {
+    "explore": true,
+    "labels": "H H H H U H H H H U U U"
+  },
+  "rewrite-dev": {
+    "explore": true,
+    "labels": "H H H H U H U U H G U U"
+  },
+  "mix21-devlong": {
+    "labels": "G G G U G G X G X G X G",
+    "roles": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "mix21-validation": {
+    "labels": "G G G G G G G G G H G G G G X G X G G G",
+    "roles": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "goal": [
+      18,
+      5
+    ],
+    "failed": true
+  },
+  "mix29-blindB": {
+    "labels": "G X G G X G G G G G H X",
+    "roles": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "goal": [
+      11,
+      3
+    ],
+    "failed": true
+  },
+  "old-blindB": {
+    "labels": "H H U U H H H X U X H H"
+  },
+  "base-blindB": {
+    "labels": "U U H G H H H H U H X H"
+  },
+  "mix32-blindC": {
+    "labels": "G X G G G H U G X X X X",
+    "roles": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "goal": [
+      11,
+      3
+    ],
+    "failed": true
+  },
+  "old-blindC": {
+    "labels": "H H U H H U U U H H H X"
+  },
+  "base-blindC": {
+    "labels": "H H U U H H U H H H H H"
+  },
+  "phaseA-blindD": {
+    "labels": "G G G G G G G G G H H H",
+    "roles": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "goal": [
+      11,
+      3
+    ],
+    "failed": true
+  },
+  "phaseM-blindD": {
+    "labels": "G G G G G G G G G H U G",
+    "roles": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "goal": [
+      11,
+      3
+    ],
+    "failed": true
+  },
+  "old-blindD": {
+    "labels": "H H U U H H H U U H U U"
+  },
+  "base-blindD": {
+    "labels": "H U H U H H H U H H H H"
+  }
+}

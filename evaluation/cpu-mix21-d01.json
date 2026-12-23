@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-23",
+  "runtime": "llama.cpp b13656, local CPU, 4 threads, 4096 context",
+  "base": "separate.gguf",
+  "adapter_sha256": "d194b61dda41147734ebd92926a4599dd6bda75875099136281fff228d92c40a",
+  "request": {
+    "model": "gemma4-baihe",
+    "messages": [
+      {
+        "role": "user",
+        "content": "写一段三百字左右的现代爱情小说。故事从一家即将打烊的便利店开始。只写正文。"
+      }
+    ],
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "temperature": 0.45,
+    "top_p": 0.92,
+    "top_k": 48,
+    "repeat_penalty": 1.015,
+    "seed": 14283,
+    "max_tokens": 900,
+    "lora": [
+      {
+        "id": 0,
+        "scale": 1.0
+      }
+    ],
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "finish_reason": "stop",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 35,
+    "prompt_ms": 212.987,
+    "prompt_per_token_ms": 6.085342857142857,
+    "prompt_per_second": 164.32927831276086,
+    "predicted_n": 255,
+    "predicted_ms": 19539.154,
+    "predicted_per_token_ms": 76.9258031496063,
+    "predicted_per_second": 12.999539284044744
+  },
+  "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 35,
+    "total_tokens": 290,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "output": "沈薇和她的女友杨晴在便利店门口站了足足半小时。店员小李终于把最后一箱啤酒推到她面前，语气里带着一丝歉意：“你们俩真是一对，连打烊都这么久。”\n\n杨晴笑得眼眶微红，伸出手，指尖轻轻触碰到了她手心上那块她送的、刻着小小的“永远”的吊坠。她没有说多余的话，只是轻轻地把手收了回来。\n\n“我今天晚上回家会带你去吃火锅。”她最后说。\n\n沈薇看着她，忽然觉得这世上所有的事情都变得简单了。她点点头，转身走向门口。\n\n“等等。”杨晴叫住了她。\n\n沈薇回头，看见她正对着店里的一个角落，那里放着一瓶她一直想买的进口红酒。\n\n“你不是说想试试吗？”杨晴问。\n\n沈薇摇了摇头，她知道她要的不是红酒，而是这片刻的宁静。她轻轻地挽住杨晴的手，两人一起走出了便利店，夜风吹散了那点暧昧的温度。",
+  "local_client": {
+    "startup_ns": 2983460300,
+    "request_to_first_visible_text_ns": 216167100,
+    "request_ns": 19755747600
+  },
+  "server_log": [
+    "0.22.679.750 I slot print_timing: id  0 | task 1 | prompt eval time =     212.99 ms /    35 tokens (    6.09 ms per token,   164.33 tokens per second)",
+    "0.22.679.759 I slot print_timing: id  0 | task 1 |        eval time =   19539.15 ms /   255 tokens (   76.93 ms per token,    13.00 tokens per second)",
+    "0.22.679.761 I slot print_timing: id  0 | task 1 |       total time =   19752.14 ms /   290 tokens"
+  ]
+}

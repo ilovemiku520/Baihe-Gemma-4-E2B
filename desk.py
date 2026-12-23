@@ -5,14 +5,14 @@ import os,sys,queue,threading,traceback,time
 from pathlib import Path
 from engine import Engine,HOME
 BG='#F6F4EE';INK='#262F35';ACC='#245848';MUTED='#58706C'
-SAMPLE="写一段现代百合小说。海边照相馆即将歇业，林芃来取十年前寄存在这里的相机，发现洗照片的人正是前女友冉雪。用林芃的第三人称视角，写到她发现底片上的秘密为止。"
+SAMPLE="写一段三百字左右的现代爱情小说。故事从一家即将打烊的便利店开始。只写正文。"
 class Desk:
     def __init__(self,root):
         self.root=root
         self.q=queue.Queue()
         self.job=None; self.engine=None; self.closing=False; self.cancel=threading.Event()
         self.saved=''
-        root.title("Baihe   /   Gemma 4")
+        root.title("Baihe   /   Gemma 4   /   基础版  0.2")
         root.configure(bg=BG)
         root.geometry('%dx%d'%(min(root.winfo_screenwidth()-85,980),min(root.winfo_screenheight()-100,790)))
         root.minsize(665,505)
@@ -84,20 +84,20 @@ class Desk:
         if not prompt and not old:return
         if len(prompt)>800:
             messagebox.showinfo('Scene brief','Keep the brief within 800 characters. Put previous scenes in the manuscript.');return
-        if old:prompt='续写下面的百合小说，不重复旧文，沿用人称、称呼和已经发生的事实。接下来的要求：'+(prompt or '自然推进剧情。')+'\n前文末段：\n'+old[-1250:]
+        if old:prompt='续写下面的小说，不重复旧文，沿用人称、称呼和已经发生的事实。接下来的要求：'+(prompt or '自然推进剧情。')+'\n前文末段：\n'+old[-1250:]
         self.cancel.clear()
         self.status['text']='Loading model…' if self.engine is None else 'Writing…'
         self.runbtn['state']=self.openbtn['state']='disabled';self.stopbtn['state']='normal'
         self.body.edit_separator();self.body['state']='disabled'
         self.first=bool(old);self.started=time.monotonic()
-        self.job=threading.Thread(target=self.worker,args=(prompt,1. if self.mode.get() else 0.),daemon=True);self.job.start()
-    def worker(self,prompt,scale):
+        self.job=threading.Thread(target=self.worker,args=(prompt,1. if self.mode.get() else 0.,bool(old)),daemon=True);self.job.start()
+    def worker(self,prompt,scale,continuing):
         try:
             if self.engine is None:self.engine=Engine()
             if self.closing:self.engine.close();return
             if not self.cancel.is_set():
                 self.q.put(('status','Writing…'))
-                gen=self.engine.stream(prompt,scale=scale)
+                gen=self.engine.stream(prompt,scale=scale,continuing=continuing)
                 try:
                     for s in gen:
                         if self.cancel.is_set():break

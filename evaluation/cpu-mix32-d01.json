@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-24",
+  "runtime": "llama.cpp b13656, local CPU, 4 threads, 4096 context",
+  "base": "separate.gguf",
+  "adapter_sha256": "761d6f5ae6e57d4a29f15b37e45ce2b8a7500ebf5b771bb6402ce6ffcc7cbc63",
+  "request": {
+    "model": "gemma4-baihe",
+    "messages": [
+      {
+        "role": "user",
+        "content": "写一段三百字左右的现代爱情小说。故事从一家即将打烊的便利店开始。只写正文。"
+      }
+    ],
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "temperature": 0.45,
+    "top_p": 0.92,
+    "top_k": 48,
+    "repeat_penalty": 1.025,
+    "dry_multiplier": 0.85,
+    "dry_allowed_length": 5,
+    "dry_penalty_last_n": 384,
+    "dry_base": 1.75,
+    "seed": 14283,
+    "max_tokens": 900,
+    "lora": [
+      {
+        "id": 0,
+        "scale": 1.0
+      }
+    ],
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "finish_reason": "stop",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 35,
+    "prompt_ms": 231.898,
+    "prompt_per_token_ms": 6.6256571428571425,
+    "prompt_per_second": 150.92842542842112,
+    "predicted_n": 254,
+    "predicted_ms": 24969.585,
+    "predicted_per_token_ms": 98.69401185770751,
+    "predicted_per_second": 10.132326989014835
+  },
+  "usage": {
+    "completion_tokens": 254,
+    "prompt_tokens": 35,
+    "total_tokens": 289,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "output": "顾薇和她的女友杨晴在便利店门口站着。店里已经空了，只剩下她们两人。她们的谈话从“今天晚上想吃什么”开始，慢慢地绕到了彼此的未来。杨晴说她想去一个老旧的画廊看一幅她一直心仪的画，但她一直没勇气去。\n\n顾薇看着她，忽然觉得她们之间隔着一整座城市。她问：“你真的想去吗？”\n\n杨晴点头，声音很轻。她们在门口徘徊了很久，直到夜风吹凉了她们的脸颊。最终，她们没有去画廊。她们只是沿着街道慢慢走着，直到路灯的颜色变淡。\n\n“我发现，我不需要一个地方去证明自己。”杨晴忽然说。\n\n顾薇停下脚步，转过身。她伸出手，轻轻握住了杨晴的手。那一刻，她们不再是两个在寻找答案的陌生人，而是两个在同时找到答案的同路人。她们没有说“我爱你”，也没有说“我喜欢你”，只是紧紧地握着，让指尖的温度，证明着她们之间的所有承诺。",
+  "local_client": {
+    "startup_ns": 3848566500,
+    "request_to_first_visible_text_ns": 301756000,
+    "request_ns": 25272045200
+  },
+  "server_log": [
+    "0.29.049.670 I slot print_timing: id  0 | task 1 | prompt eval time =     231.90 ms /    35 tokens (    6.63 ms per token,   150.93 tokens per second)",
+    "0.29.049.678 I slot print_timing: id  0 | task 1 |        eval time =   24969.58 ms /   254 tokens (   98.69 ms per token,    10.13 tokens per second)",
+    "0.29.049.679 I slot print_timing: id  0 | task 1 |       total time =   25201.48 ms /   289 tokens"
+  ]
+}

@@ -1,5 +1,0 @@
-Mapped attention adapter tensors: 200
-All shapes agree with the installed GGUF base and all values agree with the PEFT file after float16 conversion.
-561ba5927012795391c9c055a2054ac6b129a4e3d084f2ad5cb981aee02481e0 baihe.gguf
-4b29d3ffdc1d6639f469ef96ed8381b4a15f1a9d3c5b8e5f08a8e12314f7f28b adapter_model.safetensors
-740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8 gemma-4-E2B-it-Q4_K_M.gguf

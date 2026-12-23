@@ -1,0 +1,524 @@
+{
+  "model": "anchor",
+  "sha256": "0586a956200c9033b1af177bd0153db3e350ffaac382c7d9b6b0405afe9db47d",
+  "scale": 1.0,
+  "results": [
+    {
+      "id": "d01",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段三百字左右的现代爱情小说。故事从一家即将打烊的便利店开始。只写正文。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 14283,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "赵薇和她的女友陆静刚把两箱冰镇可乐搬上楼，门铃就响了。一开门，两人发现是张阿姨。她手里还拿着一瓶半杯的牛奶，嘴里含着一个被压扁的纸条。\n“这能拿回来吗？”赵薇问。\n张阿姨把纸条往桌上一放，“我妈说你俩要结婚，可她没告诉我们。所以我就想知道你们到底什么时候能回来的。”\n陆静笑出了声：“还真有这么个意思？”\n“嗯。她说以后再也不要丢下别人了。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 300.769,
+        "prompt_per_token_ms": 8.5934,
+        "prompt_per_second": 116.36837573021155,
+        "predicted_n": 137,
+        "predicted_ms": 3164.214,
+        "predicted_per_token_ms": 23.266279411764707,
+        "predicted_per_second": 42.98065807179919
+      },
+      "usage": {
+        "completion_tokens": 137,
+        "prompt_tokens": 35,
+        "total_tokens": 172,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d02",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "来个短篇爱情故事，写一个人吃醋，别用吃醋这两个字。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4216,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "苏冉和她的女友姜凝去逛街。苏冉替姜凝挑了一件裙子，然后两人走到一家咖啡馆。等她点完单，姜凝一开口：“你不是说要买那件蓝色的吗？”\n\n“我没去拿。”苏冉把手插进裤兜，“今天刚换的鞋子，还没捂热呢。”\n\n姜凝笑起来，捧着裙子看。“这可不行。我跟你讲，她刚从男友那里回来，想找你一起挑衣服。”\n苏冉一听就往后仰了仰头：“她昨晚还说要跟我分享她的新生活。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 28,
+        "prompt_ms": 319.708,
+        "prompt_per_token_ms": 11.418142857142858,
+        "prompt_per_second": 87.57991667396499,
+        "predicted_n": 139,
+        "predicted_ms": 3224.609,
+        "predicted_per_token_ms": 23.36673188405797,
+        "predicted_per_second": 42.79588626093892
+      },
+      "usage": {
+        "completion_tokens": 139,
+        "prompt_tokens": 28,
+        "total_tokens": 167,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d03",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段久别重逢的恋爱小说，地点是空无一人的候机厅。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4217,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "秦瑶和她的女友苏晴等了足足二十年才重聚。她们一起从杭州飞来北京，在这座城市里待了一整天。现在，她们在候机厅里靠墙坐着，一言不发。\n\n“你真想我回来吗？”苏晴忽然问，声音很轻。\n秦瑶点头，“我想。但是现在已经十月了，你那边连个面试都没有。”\n“那还等什么？我听说你又拿了个奖项，能多陪陪我一天。”\n秦瑶笑了笑，从包里掏出一个小盒子，打开后露出两枚金戒指。“这俩是你跟我一结婚的。回去之后，先戴上吧。”\n苏晴看着那两个圆润的戒指，把手上的手表摘下来，轻轻地盖在了盒子上。\n\n“我可不让你一个人走。”秦瑶说，“你要是再跑掉，我就把你背到下一座城市去。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 323.574,
+        "prompt_per_token_ms": 11.157724137931035,
+        "prompt_per_second": 89.62401181800762,
+        "predicted_n": 206,
+        "predicted_ms": 5090.777,
+        "predicted_per_token_ms": 24.833058536585366,
+        "predicted_per_second": 40.268901977045935
+      },
+      "usage": {
+        "completion_tokens": 206,
+        "prompt_tokens": 29,
+        "total_tokens": 235,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d04",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "请以一个动作开头，写一段古风言情，约两百字。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4218,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "柳烟一根簪子插进她的发髻里，便翻过白蝶鬓角那团碎银。她伸手去摸，指尖触到的是一团冰凉的玉石。\n“你以为我这辈子就只靠这几颗白蝶替你了？”\n金雨眉梢挑起，半仰着脸笑得花枝乱颤。“你还想跟谁争。”\n柳烟把簪子拔出来，“本该是你的。今晚也算给我留个念想。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 27,
+        "prompt_ms": 332.858,
+        "prompt_per_token_ms": 12.328074074074074,
+        "prompt_per_second": 81.1156709467701,
+        "predicted_n": 112,
+        "predicted_ms": 2506.767,
+        "predicted_per_token_ms": 22.583486486486485,
+        "predicted_per_second": 44.28014251025325
+      },
+      "usage": {
+        "completion_tokens": 112,
+        "prompt_tokens": 27,
+        "total_tokens": 139,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d05",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "给我一段恋爱轻喜剧，结尾有一个小反转。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4219,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "杨柳和她的女朋友许柔约定，从现在开始，每晚睡前都要说一句“我爱你”。但许柔是听话的，杨柳是爱吃甜粥，所以她把这句话改成“你每天都得吃一碗甜粥”。\n\n新婚之夜，杨柳端出米汤。许柔舀了一勺，又拿过杯子，想问：“那是不是我每天都要跟你说一句？”\n杨柳笑着摇头：“不是，你每天早上要给我听一句。”\n“行，”许柔回答，“那我明天就来。”\n\n第二天，杨柳出门买菜，顺便给她买了半箱白米。回家后许柔先吃了一大碗甜粥，又拿过杯子，想问：“那是不是我每天都要跟你说一句？”\n杨柳笑着摇头：“不是，你每天早上要给我听一句。”\n“行，”许柔回答，“那我明天就来。”\n\n第三天，两人都在厨房里忙活。杨柳端出米汤，许柔又拿过杯子，想问：“那是不是我每天都要跟你说一句？”\n杨柳笑着摇头：“不是，你每天早上要给我听一句。”\n“行，”许柔回答，“那我明天就来。”\n\n第四天，两人在卧室里。杨柳把小板凳推到床边，坐下等着许柔。许柔刚想开口，杨柳就把碗拿了过去，一口连同勺子一起吃完。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 21,
+        "prompt_ms": 326.309,
+        "prompt_per_token_ms": 15.538523809523811,
+        "prompt_per_second": 64.35617773337542,
+        "predicted_n": 316,
+        "predicted_ms": 6992.419,
+        "predicted_per_token_ms": 22.198155555555555,
+        "predicted_per_second": 45.048787837227714
+      },
+      "usage": {
+        "completion_tokens": 316,
+        "prompt_tokens": 21,
+        "total_tokens": 337,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d06",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段关于告白的小说，穿插几句方言。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4220,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "秦瑶和她的女朋友李梅在小卖部门口站了足足半小时。\n“你真要跟我走？”\n李梅一开口，秦瑶就往后退了一步。“嗯。”\n她伸手揽住李梅的腰，轻轻把她抱进怀里，“我一个人家，谁知道晚上该干啥。”\n“不行，”李梅推了秦瑶一把，“我们得找个地方，你别光顾着问我‘去哪儿’。”\n两人一上楼，李梅直接在客厅里倒了一盆水。秦瑶接过那盆，小心翼翼地把她的脚浸进去。\n“你可真有福气，”李梅说，“能让我这么快就答应了。”\n秦瑶抬起头，看着她湿漉漉的裙子，笑得眼圈都红了。“你这人，我哪儿舍得推开？”\n“哎呀，我就想问你，”李梅弯下腰，把水盆里的水倒掉，“咱们俩什么时候才能一起住进一间房里？我跟你说，我妈最近老是拿我‘吃干饭’。”\n秦瑶伸手摸了摸她的脸颊，轻声道：“等咱俩结婚了，我给你带去吃。你还想怎么样？”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 24,
+        "prompt_ms": 330.029,
+        "prompt_per_token_ms": 13.751208333333333,
+        "prompt_per_second": 72.72088210429993,
+        "predicted_n": 279,
+        "predicted_ms": 6409.597,
+        "predicted_per_token_ms": 23.05610431654676,
+        "predicted_per_second": 43.37246163838382
+      },
+      "usage": {
+        "completion_tokens": 279,
+        "prompt_tokens": 24,
+        "total_tokens": 303,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d07",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段异地恋的故事。以一通打错的电话开场。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4221,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "沈青在听筒里听到了“小鱼”的声音，她猛地起身，去看了看墙上贴着的照片。那是一张她在湖边和女友许晴合影的。昨晚她跟许晴说起这个周末要去看望岳母，连句带笑喊着：“你别忘了，我跟你报的那个电话，是不是打错了？”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 26,
+        "prompt_ms": 339.474,
+        "prompt_per_token_ms": 13.056692307692307,
+        "prompt_per_second": 76.58907604116958,
+        "predicted_n": 81,
+        "predicted_ms": 1802.595,
+        "predicted_per_token_ms": 22.5324375,
+        "predicted_per_second": 44.38046261084714
+      },
+      "usage": {
+        "completion_tokens": 81,
+        "prompt_tokens": 26,
+        "total_tokens": 107,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d08",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段暧昧期的心动，背景是近未来，只给小说正文。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4222,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "林薇和她的女友小雅在星轨上跳舞。灯光闪过一排整齐的太空舱，两人紧紧挨着，肩膀几乎贴在一起。小雅突然停下来，指尖轻轻触碰林薇左耳耳廓上的一颗微型散热风扇。\n“你是不是想我？”\n林薇心跳漏了一拍，她伸手按了按小雅的手背。\n“别说。”\n小雅把手收回来，转身对着星河的另一边喊了一声：“下一站，跟我一起去。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 28,
+        "prompt_ms": 336.67,
+        "prompt_per_token_ms": 12.023928571428572,
+        "prompt_per_second": 83.16749339115454,
+        "predicted_n": 120,
+        "predicted_ms": 2736.052,
+        "predicted_per_token_ms": 22.99203361344538,
+        "predicted_per_second": 43.49332541925372
+      },
+      "usage": {
+        "completion_tokens": 120,
+        "prompt_tokens": 28,
+        "total_tokens": 148,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d09",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段爱情小说。有个男快递员把一束花送到了隔壁。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4223,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "陆辞和他的女友顾晴同住一栋楼。那天他收货箱里放着一束红玫瑰，配了一张卡片：“给你女朋友的。”\n顾晴看着那堆枯黄的白菊花，问她妈是不是把送错人了。\n“你上周说想换个名字。”陆辞从墙角掏出另一张卡，上面写着“顾雪”。\n他俩一向不怎么吵架，可这回顾晴挑眉问：“谁让你给我的？”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 27,
+        "prompt_ms": 78.868,
+        "prompt_per_token_ms": 2.9210370370370367,
+        "prompt_per_second": 342.3441700055789,
+        "predicted_n": 111,
+        "predicted_ms": 2889.585,
+        "predicted_per_token_ms": 26.268954545454545,
+        "predicted_per_second": 38.06775021326592
+      },
+      "usage": {
+        "completion_tokens": 111,
+        "prompt_tokens": 27,
+        "total_tokens": 138,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d10",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一个甜甜的恋爱故事，主角的哥哥负责开车，顺便吐槽几句。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4224,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "林薇和她女朋友许晴下车后，她的哥哥王峰立刻接过了方向盘。\n“快点上，我这车停了半天。”\n“你又在发呆了。”许晴挑了挑眉，把手伸到后座，“先陪我聊会儿，要不然我们俩还怪谁的。”\n林薇点头，从容地坐在前排。\n“今天是不是又是被你的女朋友折腾了？”王峰问。\n“你得负责啊，”许晴靠在椅背上，眼睛一眨不眨地盯着后视镜，“她今天早上赖床，结果我给她找了个最贵的酒店，她说要先跟她的‘小女友’说一声。”\n林薇笑出了声：“那你就该陪她去趟北京了。你还想跟你媳妇开个路？”\n“行吧，我明天就让她拿行李箱来。不过许晴，你得注意安全。”\n“哪有那么危险？”\n王峰按了喇叭，“你可别忘了，我们俩都快三十岁了。”",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 94.549,
+        "prompt_per_token_ms": 3.2603103448275865,
+        "prompt_per_second": 306.71926725824704,
+        "predicted_n": 234,
+        "predicted_ms": 4567.643,
+        "predicted_per_token_ms": 19.60361802575107,
+        "predicted_per_second": 51.010991883560074
+      },
+      "usage": {
+        "completion_tokens": 234,
+        "prompt_tokens": 29,
+        "total_tokens": 263,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d11",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "写一段现代爱情小说。男同事老周借走了一件重要的东西，闹出误会。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4225,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "林晓和她的女友小青在公司一起加班。老周拿走了她送给一人的纪念钥匙，说想找人开锁。小青知道是哪把钥匙，但怕麻烦林晓，就让她一个人去取。那晚上两人在家门口对峙，争执到一半，小青才喊出“林晓”。\n“你还记得我给你买的那个红色的铁环吗？昨天晚上我就在家里给你缝线呢。”\n林晓一愣，她一直以为自己是送小青的礼物。原来那根铁丝，是用来固定她的枕头角，小青为了给她找个安全位置，特意用红丝缝了一下。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 31,
+        "prompt_ms": 96.955,
+        "prompt_per_token_ms": 3.12758064516129,
+        "prompt_per_second": 319.7359599814347,
+        "predicted_n": 148,
+        "predicted_ms": 3466.063,
+        "predicted_per_token_ms": 23.578659863945578,
+        "predicted_per_second": 42.41123141731699
+      },
+      "usage": {
+        "completion_tokens": 148,
+        "prompt_tokens": 31,
+        "total_tokens": 179,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "d12",
+      "request": {
+        "model": "gemma4-baihe",
+        "messages": [
+          {
+            "role": "user",
+            "content": "来段爱情小说，开头写爸爸在家里修收音机。"
+          }
+        ],
+        "max_tokens": 1200,
+        "seed": 4226,
+        "temperature": 0.65,
+        "top_p": 0.92,
+        "top_k": 48,
+        "repeat_penalty": 1.075,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "cache_prompt": false
+      },
+      "output": "王薇和她的女朋友许琴刚搬进新家。爸爸开门，从客厅里拿出一个老式收音机，架在桌上给她听。\n“这可比我以前买的还好，”父亲说，“它能收到全世界的电台。”\n王薇戴上耳机，一串电流声接着是熟悉的歌声。她和许琴刚刚搬进来，爸爸已经把她们两个人都装进了那个老式收音机里。",
+      "stop": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 24,
+        "prompt_ms": 69.299,
+        "prompt_per_token_ms": 2.8874583333333335,
+        "prompt_per_second": 346.3253438000548,
+        "predicted_n": 101,
+        "predicted_ms": 2660.92,
+        "predicted_per_token_ms": 26.6092,
+        "predicted_per_second": 37.58098702704328
+      },
+      "usage": {
+        "completion_tokens": 101,
+        "prompt_tokens": 24,
+        "total_tokens": 125,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "device": "NVIDIA L40S"
+}
