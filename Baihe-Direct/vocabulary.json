@@ -1,0 +1,410 @@
+[
+  {
+    "term": "妻子",
+    "category": "情节对照",
+    "count": 42,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "主人",
+    "category": "角色与约定",
+    "count": 23,
+    "priority": false,
+    "action": "仅对应场景",
+    "en": "mistress"
+  },
+  {
+    "term": "玩具",
+    "category": "衣物与道具",
+    "count": 19,
+    "priority": false,
+    "action": "仅对应场景",
+    "en": "sex toy"
+  },
+  {
+    "term": "吮吸",
+    "category": "动作",
+    "count": 13,
+    "priority": false,
+    "action": "频次加权",
+    "en": "sucking"
+  },
+  {
+    "term": "阴蒂",
+    "category": "身体",
+    "count": 12,
+    "priority": true,
+    "action": "频次加权",
+    "en": "clitoris"
+  },
+  {
+    "term": "玻璃",
+    "category": "情节对照",
+    "count": 12,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "穴口",
+    "category": "身体",
+    "count": 7,
+    "priority": false,
+    "action": "频次加权",
+    "en": "vaginal opening"
+  },
+  {
+    "term": "手指",
+    "category": "身体",
+    "count": 7,
+    "priority": true,
+    "action": "频次加权",
+    "en": "fingers"
+  },
+  {
+    "term": "双腿",
+    "category": "身体",
+    "count": 6,
+    "priority": false,
+    "action": "仅统计",
+    "en": "legs"
+  },
+  {
+    "term": "高潮",
+    "category": "反应与感受",
+    "count": 6,
+    "priority": true,
+    "action": "频次加权",
+    "en": "orgasm"
+  },
+  {
+    "term": "淫液",
+    "category": "反应与感受",
+    "count": 6,
+    "priority": false,
+    "action": "频次加权",
+    "en": "wetness"
+  },
+  {
+    "term": "内裤",
+    "category": "衣物与道具",
+    "count": 6,
+    "priority": false,
+    "action": "仅对应场景",
+    "en": "underwear"
+  },
+  {
+    "term": "指尖",
+    "category": "身体",
+    "count": 5,
+    "priority": false,
+    "action": "频次加权",
+    "en": "fingertips"
+  },
+  {
+    "term": "腿根",
+    "category": "身体",
+    "count": 5,
+    "priority": false,
+    "action": "频次加权",
+    "en": "inner thighs"
+  },
+  {
+    "term": "刺激",
+    "category": "反应与感受",
+    "count": 5,
+    "priority": false,
+    "action": "频次加权",
+    "en": "stimulation"
+  },
+  {
+    "term": "敏感",
+    "category": "反应与感受",
+    "count": 5,
+    "priority": false,
+    "action": "频次加权",
+    "en": "sensitive"
+  },
+  {
+    "term": "腿间",
+    "category": "身体",
+    "count": 4,
+    "priority": false,
+    "action": "频次加权",
+    "en": "between her legs"
+  },
+  {
+    "term": "快感",
+    "category": "反应与感受",
+    "count": 4,
+    "priority": false,
+    "action": "频次加权",
+    "en": "pleasure"
+  },
+  {
+    "term": "肿胀",
+    "category": "反应与感受",
+    "count": 4,
+    "priority": false,
+    "action": "频次加权",
+    "en": "swollen"
+  },
+  {
+    "term": "赤裸",
+    "category": "反应与感受",
+    "count": 4,
+    "priority": false,
+    "action": "频次加权",
+    "en": "naked"
+  },
+  {
+    "term": "臀肉",
+    "category": "身体",
+    "count": 3,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "臀瓣",
+    "category": "身体",
+    "count": 3,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "臀部",
+    "category": "身体",
+    "count": 3,
+    "priority": false,
+    "action": "频次加权",
+    "en": "buttocks"
+  },
+  {
+    "term": "湿透",
+    "category": "反应与感受",
+    "count": 3,
+    "priority": false,
+    "action": "频次加权",
+    "en": "soaked"
+  },
+  {
+    "term": "吸力",
+    "category": "衣物与道具",
+    "count": 3,
+    "priority": false,
+    "action": "仅对应场景",
+    "en": "suction"
+  },
+  {
+    "term": "震动",
+    "category": "衣物与道具",
+    "count": 3,
+    "priority": false,
+    "action": "仅对应场景",
+    "en": "vibration"
+  },
+  {
+    "term": "手表",
+    "category": "情节对照",
+    "count": 3,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "探入",
+    "category": "动作",
+    "count": 2,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "揉捏",
+    "category": "动作",
+    "count": 2,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "贴着",
+    "category": "动作",
+    "count": 2,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "收缩",
+    "category": "反应与感受",
+    "count": 2,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "喘息",
+    "category": "反应与感受",
+    "count": 2,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "安全词",
+    "category": "角色与约定",
+    "count": 2,
+    "priority": false,
+    "action": "仅对应场景",
+    "en": "safeword"
+  },
+  {
+    "term": "腕表",
+    "category": "情节对照",
+    "count": 2,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "乳房",
+    "category": "身体",
+    "count": 1,
+    "priority": true,
+    "action": "偏好保留",
+    "en": "breasts"
+  },
+  {
+    "term": "阴唇",
+    "category": "身体",
+    "count": 1,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "乳尖",
+    "category": "身体",
+    "count": 1,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "摩擦",
+    "category": "动作",
+    "count": 1,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "亲吻",
+    "category": "动作",
+    "count": 1,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "颤抖",
+    "category": "反应与感受",
+    "count": 1,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "战栗",
+    "category": "反应与感受",
+    "count": 1,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "抽搐",
+    "category": "反应与感受",
+    "count": 1,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "湿热",
+    "category": "反应与感受",
+    "count": 1,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "胸部",
+    "category": "身体",
+    "count": 0,
+    "priority": true,
+    "action": "偏好保留",
+    "en": "chest"
+  },
+  {
+    "term": "阴道",
+    "category": "身体",
+    "count": 0,
+    "priority": true,
+    "action": "偏好保留",
+    "en": "vagina"
+  },
+  {
+    "term": "抚摸",
+    "category": "动作",
+    "count": 0,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "爱抚",
+    "category": "动作",
+    "count": 0,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "酥麻",
+    "category": "反应与感受",
+    "count": 0,
+    "priority": false,
+    "action": "仅统计",
+    "en": ""
+  },
+  {
+    "term": "潮喷",
+    "category": "反应与感受",
+    "count": 0,
+    "priority": true,
+    "action": "偏好保留",
+    "en": "squirting"
+  },
+  {
+    "term": "内高",
+    "category": "反应与感受",
+    "count": 0,
+    "priority": true,
+    "action": "偏好保留",
+    "en": ""
+  },
+  {
+    "term": "内高潮",
+    "category": "反应与感受",
+    "count": 0,
+    "priority": true,
+    "action": "偏好保留",
+    "en": "internal orgasm"
+  }
+]

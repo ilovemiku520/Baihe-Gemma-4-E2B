@@ -1,0 +1,18 @@
+# Generated locally during setup
+/.setup-packages/
+/runtime/
+/runtime.zip
+/model/*.gguf
+!/model/baihe-direct.gguf
+*.part
+*.partial
+
+# Local drafts, logs and caches
+/tmp/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.toml
+*.jsonl
+*.call

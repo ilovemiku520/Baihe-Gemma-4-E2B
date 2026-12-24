@@ -1,47 +1,54 @@
-# Baihe · 本地写百合小说的模型 · 基础版
+# Baihe Direct · 本地百合小说写作台
 
-**v0.3.0 · Chinese GL fiction · Gemma 4 E2B IT · Experimental**
+**v0.4.0 · Windows x64 · Gemma 4 E2B IT · 实验版**
 
-Baihe writes and continues short romance scenes in Simplified Chinese. This release adds a new attention adapter trained on fiction and updates the settings for new scenes. It runs locally on Windows x64 after setup.
+用中文输入人物、场景和想续写的几句话。默认模式在左侧展示英文初稿，在右侧展示中文译稿。也可以直接用中文写作，或用同一条要求和随机种子对照新旧输出层。
 
-[Download v0.3.0](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/releases/download/v0.3.0/Baihe-v0.3.0.zip) · [Setup](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/blob/v0.3.0/GUIDE.md) · [Full story](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/blob/v0.3.0/sample.md) · [Raw test](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/blob/v0.3.0/sample.json) · [Compare versions](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/blob/v0.3.0/RESULTS.md) · [Hugging Face](https://huggingface.co/hatsunemiku520/Baihe-Gemma-4-E2B)
+> **18+**　本版含可选的成人词汇增强和成人测试文本，仅供成年人使用。只适用于虚构、成年且自愿的角色。请在分享生成结果前自行检查。
 
-## Latest test · 久别重逢
+[下载 Baihe-v0.4.0.zip](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/releases/download/v0.4.0/Baihe-v0.4.0.zip) · [应用源码](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/tree/v0.4.0/Baihe-Direct) · [测试说明](DIRECT-TESTS.md) · [艾拉拉与玛雅 · 中英文测试原文（18+）](Elara-v0.4.0.md) · [Hugging Face](https://huggingface.co/hatsunemiku520/Baihe-Gemma-4-E2B)
 
-The only user message was
+## 第一次使用
 
-> 写一段久别重逢的爱情小说。
+1. 准备 Windows 64 位 Python 3.11 或更新版本，包含 pip 和 Tcl/Tk。建议至少 12 GB 内存，独立安装预留 15 GB 磁盘空间。
+2. 解压完整 ZIP，进入 `Baihe-Direct` 文件夹，双击 **首次安装.bat**。首次安装会按需下载公开基模、llama.cpp b13656 与依赖，并在本机校验文件。
+3. 双击 **启动写作.bat**。输入要求后按 Ctrl+Enter 生成，按 Ctrl+S 保存。安装完成后，写作和翻译均可离线运行。
 
-The unedited opening reads
+已有 v0.3.0 的用户可以将整个 `Baihe-Direct` 文件夹放在原版 `engine.py` 旁边，复用原有基模和运行时。额外预留约 8 GB。保留原目录即可继续使用旧版。
 
-> 叶瑶和她的女友唐薇，曾经是彼此生命中不可或缺的部分。她们从大学时代开始，便携手并肩走过无数个春秋，一起经历了青春的懵懂、热恋的甜蜜，以及最初的试探与成长。然而，命运的岔路口让他们各自选择了不同的方向，一分为二，最终在时间的长河里，彼此成了陌路人。
+## 从一段日常开始
 
-**821 tokens in 70.08 seconds · 11.71 tokens/s** on a four-thread Windows CPU, excluding startup. Seed 251203. The model stopped naturally. A separate local replay reproduced the exact token sequence.
+> 两个相恋多年的成年女人在雨夜收拾旧公寓。阿澄找到一张没寄出的明信片，林安伸手把它翻了过来。从她们的对白写起，以阿澄的第一人称续写，只写正文。
 
-There was no system prompt or gender hint in the request. The opening adapter favors female leads. The story introduces two girlfriends and contains the pronoun slip “他们” and repetition “依赖与依赖”. Both remain in the [full text](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/blob/v0.3.0/sample.md).
+| 想做什么 | 在右上角选择 |
+| --- | --- |
+| 一边看英文初稿，一边读中文译稿 | 英文起草 → 中文翻译 |
+| 保持中文输入，直接续写 | Baihe · 新权重 |
+| 同题、同种子比较两个输出层 | 同题对照 |
+| 用调整前的输出层生成 | Baihe · 旧权重 |
+| 翻译已有英文稿 | 英译中 |
 
-## How well did it work?
+词汇增强默认勾选，仅在命中相关题材时启用。识别规则可能误判，日常写作可以取消勾选。关闭增强也不能保证输出适合所有读者。
 
-The two versions received the same prompts, seeds and token limits. An AI reader reviewed anonymized outputs. A male character is welcome in a supporting role. A man–woman romantic pairing fails the relationship check. Correctly completing the requested action is a separate requirement.
+## 这个版本改了什么
 
-| Check | v0.3.0 | v0.2.0 |
-| --- | ---: | ---: |
-| Two women in the romance, no gender cue | 8/8 | 8/8 |
-| Two women in the romance, male supporting role requested | 3/4 | 4/4 |
-| Male character carries out the requested action | 1/4 | 0/4 |
-| Continuation preserves the scene and advances the relationship | 2/4 | 2/4 |
-| Preferred by the reader | 5/16 | 11/16 |
+本版配套新的注意力适配器和直接修改的输出层。程序在本机用 `head.npz` 替换 1,084 行权重，输出层以 FP16 保存。中文词汇版再应用 `lex.bin` 的 34 行校准，共涉及 1,092 个不同的词元。英文起草与英译中使用同一本机模型。
 
-**The strict test failed.** The new version established the intended pairing in 11 of 12 new scenes. In b10, it called the characters girlfriends, then described them as “这对男女”. The test also requires at least three of four supporting actions and no mixed-gender romance. The four continuations already provide characters and are scored separately.
+一次同题抽样中，中文增强版覆盖 3 种目标词，英文起草后翻译覆盖 8 种。译文更长，也有直译腔。这是小样本用词测试，无法说明所有提示上的故事质量。模型还可能混淆人物指代、遗漏场景线索或提前收尾。
 
-These are small-sample judgments. The reader preferred v0.2.0 overall. Keep that version available if you prefer its prose.
+已在 Linux CPU 上实际构建并运行两种模型，使用虚拟显示器测试写作界面。Windows 安装流程经过模拟测试，尚未在 Windows 实机运行。
 
-## Run the tested configuration
+**目录说明**　新版的全部运行文件集中在 [Baihe-Direct](Baihe-Direct/) 目录中。根目录原有启动器、训练记录、样例和 GUIDE.md 保留作 v0.3.0 对照。
 
-Extract the new ZIP and follow the [Windows guide](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/blob/v0.3.0/GUIDE.md). Run `python fetch.py` after installing `requests`. It retrieves the pinned base and runtime. Use `Open Baihe.cmd` to launch the desk, or run `python -B measure.py` to repeat the reunion test.
+## 下载与来源
 
-The engine uses `attention.gguf` with `opening.gguf` and switches strengths after eight tokens. The PEFT file contains just the attention weights. The attention weights live in `training/weights/novel` and the two inference adapters live in `model`. See [SHA256SUMS](SHA256SUMS) for the package file hashes.
+- [Gemma 4 E2B IT](https://huggingface.co/google/gemma-4-E2B-it) · [固定的 Q4_K_M 基模](https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/tree/0314792d7f1f7e229411f620751375812bb9faf2) · [llama.cpp b13656](https://github.com/ggml-org/llama.cpp/releases/tag/b13656)
+- [v0.3.0 历史版本](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/releases/tag/v0.3.0) · [v0.3.0 测试记录](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/blob/v0.3.0/RESULTS.md)
 
-[Training and data notes](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/blob/v0.3.0/training/README.md) · [Evaluation records](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/tree/v0.3.0/evaluation) · [Previous release](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/releases/tag/v0.2.0)
+本版公开安装脚本、推理代码、注意力适配器、两份输出层补丁和汇总词表。原始训练素材未随包发布。权重可能记住训练片段。
 
-The base is [Google Gemma 4 E2B IT](https://huggingface.co/google/gemma-4-E2B-it). The source books and private training examples are excluded.
+安装包 SHA-256
+
+```text
+2de286bae43a0ed2d4b5e90012a23f1ac848a5d065c664a54e3542cdf32034b7
+```
