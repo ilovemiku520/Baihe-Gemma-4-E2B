@@ -3,8 +3,8 @@ from engine import Engine, HOME, BASE, ADAPTER, ATTENTION, BODY
 import sys, time, json, hashlib, datetime
 from pathlib import Path
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-name=sys.argv[1] if len(sys.argv)>1 else 'selected'
-cases=json.loads((Path(sys.argv[2]) if len(sys.argv)>2 else HOME/'local.json').read_text(encoding='utf8'))
+name=sys.argv[1] if len(sys.argv)>1 else datetime.datetime.now().strftime('run-%Y%m%d-%H%M%S-%f')
+cases=json.loads((Path(sys.argv[2]) if len(sys.argv)>2 else HOME/'reunion.json').read_text(encoding='utf8'))
 for c in cases:
     dest=HOME/'tmp'/(name+'-'+c['id']+'.json')
     if dest.exists():continue
@@ -14,7 +14,7 @@ for c in cases:
         ready=clock()
         first=None
         pieces=[]
-        for piece in model.stream(c['prompt'],limit=c.get('limit',900),seed=c['seed']):
+        for piece in model.stream(c['prompt'],limit=c.get('limit',900),seed=c['seed'],continuing=c.get('continuing',False)):
             if first is None:first=clock()
             pieces.append(piece)
         end=clock()

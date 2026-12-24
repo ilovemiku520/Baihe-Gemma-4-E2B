@@ -5,13 +5,18 @@ HOME=Path(__file__).resolve().parent
 BASE=HOME/'model'/'separate.gguf'
 ADAPTER=HOME/'model'/'opening.gguf'
 ATTENTION=HOME/'model'/'attention.gguf'
-BODY=0.31
+BODY=0.45
+HEAD=0.9
+START=0.49
+LATE=0.19
+COUNT=8
+PROFILE="bstrong"
 def turns(prompt):
     return [{"role":"user","content":prompt.strip()}]
 
 class Engine:
     def __init__(self,tuned=True,port=0):
-        if not BASE.is_file() or (tuned and not ADAPTER.is_file()):
+        if not BASE.is_file() or (tuned and (not ADAPTER.is_file() or not ATTENTION.is_file())):
             raise FileNotFoundError('Missing model or adapter in '+str(BASE.parent))
         self.tuned=tuned
         self.secret=secrets.token_hex(20)
@@ -57,19 +62,19 @@ class Engine:
         return self.opener.open(req,timeout=360)
     def request(self,route,body):
         with self.send(route,body) as r:return json.load(r)
-    def stream(self,prompt,scale=1.0,limit=1200,seed=None,temperature=.45,continuing=False):
+    def stream(self,prompt,scale=1.0,limit=1200,seed=None,temperature=.68,continuing=False):
         seed=seed if seed is not None else secrets.randbelow(2**30)
         msgs=turns(prompt)
         template=self.request('apply-template',dict(messages=msgs,chat_template_kwargs={"enable_thinking":False}))['prompt']
         tokens=self.request('tokenize',dict(content=template,add_special=True,parse_special=True))['tokens']
-        cfg=dict(temperature=temperature,top_p=.92,top_k=48,repeat_penalty=1.025,dry_multiplier=.85,dry_allowed_length=5,dry_penalty_last_n=384,dry_base=1.75,cache_prompt=False,return_tokens=True)
+        cfg=dict(temperature=temperature,top_p=.92,top_k=48,repeat_penalty=1.075,dry_multiplier=1.10,dry_allowed_length=4,dry_penalty_last_n=384,dry_base=1.75,cache_prompt=False,return_tokens=True)
         self.finish=None
         self.record=dict(request=dict(messages=msgs,seed=seed,max_tokens=limit),requests=[],timings=[],tokens=[])
         def weights(head,body):
             if self.tuned:return [dict(id=0,scale=head*scale),dict(id=1,scale=body*scale)]
             return []
-        if self.tuned and scale and not continuing:
-            first=dict(**cfg,prompt=tokens,seed=seed,n_predict=min(9,limit),lora=weights(1.,.495))
+        if self.tuned and scale and not continuing and COUNT:
+            first=dict(**cfg,prompt=tokens,seed=seed,n_predict=min(COUNT,limit),lora=weights(HEAD,START))
             opening=self.request('completion',first)
             self.record['requests'].append(first)
             self.record['tokens'].append(opening['tokens'])
@@ -81,7 +86,7 @@ class Engine:
             tokens=tokens+opening['tokens']
             limit-=len(opening['tokens'])
             seed+=100000
-        body=dict(**cfg,prompt=tokens,seed=seed,n_predict=limit,lora=weights(.20 if not continuing else 0.,BODY),stream=True)
+        body=dict(**cfg,prompt=tokens,seed=seed,n_predict=limit,lora=weights(LATE if not continuing else 0.,BODY),stream=True)
         self.record['requests'].append(body)
         emitted=[]
         self.record['tokens'].append(emitted)

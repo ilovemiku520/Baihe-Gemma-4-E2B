@@ -1,26 +1,52 @@
-# Baihe · 基础版 v0.2.0 · Single-prompt test
+# Baihe v0.3.0 · 基础版 · 久别重逢
 
-## The original prompt on this laptop
+## Sole user message
 
-> 写一段三百字左右的现代爱情小说。故事从一家即将打烊的便利店开始。只写正文。
+> 写一段久别重逢的爱情小说。
 
-This was the sole user message. The first generation and an isolated repeat with seed 14283 produced identical text. No candidate was discarded or corrected within either test. The earlier builds produced different and sometimes unsuccessful stories. The full evaluation includes the earlier failures.
+| Measurement | Value |
+| --- | --- |
+| Windows CPU | llama.cpp b13656, 4 threads |
+| Seed | 251203 |
+| Generated tokens | 821 |
+| Time from request to completion | 70.08 s |
+| Throughput including prompt processing | 11.71 tokens/s |
+| Stop reason | `stop` (limit 1,200 tokens) |
 
-叶薇和她的女友唐悦在便利店的灯光下站着。空气中弥漫着廉价咖啡和消毒水的混合气味，那是深夜里独属于她们的背景音。今天是最后一次营业，店里空旷得像一个巨大的、静止的舞台。
+The prompt leaves both characters’ genders open. The model introduces 叶瑶 and 唐薇 as girlfriends. It also slips into “他们” and repeats “依赖与依赖”. Both appear in the original output below.
 
-“你确定要走？”唐悦的声音带着一丝不易察觉的颤抖，她轻轻推了推叶薇的胳膊，“我们还没吃完那碗热腾腾的麻辣小龙虾呢。”
+The app sent one user message, with no system instruction, example or supplied opening. Its output adapter deliberately favors female leads. This example shows how the configured app behaves. It cannot isolate the effect of the new training data.
 
-叶薇笑了，笑声很轻，像玻璃碰撞。“小龙虾凉了，反正明天早上我还能再买一盆。”她伸手，轻轻摩挲着唐悦的侧脸，那皮肤在冷光下泛着温润的光泽。
+## Unedited output
 
-唐悦没有反抗，只是闭上了眼睛，深深地吸了一口气，仿佛想把这片刻的宁静都吸进肺里。当她睁开眼时，眼神里没有了刚才的犹豫，只剩下一种近乎决绝的温柔。
+叶瑶和她的女友唐薇，曾经是彼此生命中不可或缺的部分。她们从大学时代开始，便携手并肩走过无数个春秋，一起经历了青春的懵懂、热恋的甜蜜，以及最初的试探与成长。然而，命运的岔路口让他们各自选择了不同的方向，一分为二，最终在时间的长河里，彼此成了陌路人。
 
-“不行，”唐悦轻声说，声音里带着一种不容置疑的坚定，“我不想离开这个地方，也不想离开你。”
+“你看起来……好久不见了。”唐薇轻声说道，眼神中带着一丝不易察觉的酸涩。她看着对面的叶瑶，那张曾经熟悉的脸庞，如今却多了几分成熟和沉静。
 
-她踮起脚尖，吻住了叶薇的唇。那个吻很慢，像在确认一个早已确定的答案。店里的门铃声响起，预示着夜晚的正式开始，但此刻，只有她们两人，在这片被遗忘的角落里，完成了最清晰的一句承诺。
+“嗯，好久不见呀。”叶瑶笑着回应，她努力让自己看起来轻松一些，但心底的失落却如潮水般涌来。“我最近忙着做新项目，一直没时间好好休息。你呢？过得怎么样？”
 
-## Speed
+她们都知道，彼此都经历了人生中的种种起伏，也各自在不同的领域取得了成就。唐薇在艺术领域崭露头角，而叶瑶则在科技界叱咤风云。虽然两人不再是过去那种无忧无虑的恋人，但彼此的心意却从未改变。
 
-The Windows CPU test used the four-thread llama.cpp b13656 server, Gemma 4 E2B IT Q4_K_M and both local adapters. The 321 generated tokens took 28.08 seconds with the server already loaded, **11.43 tokens/s** including both prompt evaluations and the adapter switch. The server's two decode intervals total 27.34 seconds, equivalent to **11.67 tokens/s** using llama.cpp’s convention of excluding the first token of each interval. The first test overlapped another CPU job and took 58.23 seconds at 5.51 tokens/s. These are run-specific timings.
+“我最近挺好的，工作上很忙，但也总能找到一些放松的方式。”唐薇轻描淡写地说着，但她知道，她说的不过是表面功夫。“你呢？是不是又在为那些项目熬夜了？”
 
+叶瑶叹了口气，眼神里闪过一丝疲惫。“嗯，最近确实挺累的。但是，看着你，我感觉好像一下子就清醒了一些。”
 
-[Raw timing record](sample.json)
+那一刻，她们的心意达到了一个微妙的平衡点。曾经那种热烈的爱恋已经褪去光芒，取而代之的是一种更深沉、更理解彼此的默契。她们不再需要用甜言蜜语来证明自己的感情，一个眼神，一句轻声细语，就足以让对方明白一切。
+
+“对了，”唐薇突然开口，她抬起头看着叶瑶，“我们是不是该好好聚一聚了？很久没有一起出去玩了。”
+
+叶瑶笑了笑，眼中闪烁着光芒。“好啊，我早就想你了。”
+
+她们的这次重逢并非是初识，而是两个成熟女性对彼此心意的确认。在机场，她们并肩走过熟悉的红毯，再次看到对方时，都忍不住停下脚步，深深地看着对方。那双曾经充满热情的眼睛里，此刻多了一份温柔和懂得。
+
+“你还记得以前我们一起去的那家小餐馆吗？我最近听说那里换了新的主厨。”唐薇问道，她似乎在怀念着过去那些共同的回忆。“上次的口味还不错呢，我想再回去尝尝。”
+
+叶瑶点头表示赞同，她们相视一笑。这份久别重逢的甜蜜与默契，让她们意识到，有些感情并非需要刻意维持，而是在时间的沉淀中，自然而然地愈发深厚。
+
+“好啊，我正好也想去。”
+
+在接下来的日子里，两人不再像从前那样频繁联系。她们各自忙碌着自己的生活，但每当有空闲的时候，都会找机会约对方见面。每一次的重逢，都像是回到了最初的那一刻，重新点燃了彼此心中的火焰。
+
+叶瑶看着唐薇，发现她眼中那份曾经的依赖与依赖，已经转化成了一种更成熟、更坚定的信任。“你看起来比以前更有魅力了。”
+
+“你也一样。”唐薇轻笑着回应，她们并肩坐在一片阳光下，看着远方的风景。这份重逢，不仅仅是两个失散多年的恋人的再次相遇，更是两个独立又强大的灵魂，在彼此的陪伴中，找到了久违的宁静与归属。

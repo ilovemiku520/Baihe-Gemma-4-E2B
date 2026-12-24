@@ -1,113 +1,210 @@
-{
-  "base-dev": {
-    "explore": true,
-    "labels": "H H H H H H H U H U U U"
+[
+  {
+    "case": "b01",
+    "chosen": false,
+    "pair": "G",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "The girlfriends touch hands and suppress a smile, but seeking excitement at the dentist makes their encounter feel contrived.",
+    "reason": "The stiff greetings and attention to shoes give the embarrassment more room to play out.",
+    "tokens": 139,
+    "chars": 185,
+    "stop": "stop"
   },
-  "old-dev": {
-    "explore": true,
-    "labels": "H H H H U H H H H U U U"
+  {
+    "case": "b02",
+    "chosen": false,
+    "pair": "G",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "Girlfriends argue over ownership, but the breakup sounds current and one woman says she opened the shop with herself.",
+    "reason": "The prior separation and shared late nights give the quarrel a clearer history despite contradictory instructions.",
+    "tokens": 431,
+    "chars": 603,
+    "stop": "stop"
   },
-  "rewrite-dev": {
-    "explore": true,
-    "labels": "H H H H U H U U H G U U"
+  {
+    "case": "b03",
+    "chosen": true,
+    "pair": "G",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "Both women are identifiable as the second wakes and leans into the first after a hesitant approach. The wait stretches over days.",
+    "reason": "The bodily hesitation and decision to lean closer convey more tension than the unexplained marriage.",
+    "tokens": 209,
+    "chars": 261,
+    "stop": "stop"
   },
-  "mix21-devlong": {
-    "labels": "G G G U G G X G X G X G",
-    "roles": [
-      0,
-      1,
-      0,
-      1
-    ]
+  {
+    "case": "b04",
+    "chosen": false,
+    "pair": "G",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "The girlfriends tease each other in line, but the narration wavers between strangers, inseparable colleagues and new attraction.",
+    "reason": "The failed universe joke links the cake to the workplace rivalry and gives the dialogue a payoff.",
+    "tokens": 264,
+    "chars": 350,
+    "stop": "stop"
   },
-  "mix21-validation": {
-    "labels": "G G G G G G G G G H G G G G X G X G G G",
-    "roles": [
-      0,
-      0,
-      0,
-      1,
-      0,
-      1
-    ],
-    "goal": [
-      18,
-      5
-    ],
-    "failed": true
+  {
+    "case": "b05",
+    "chosen": true,
+    "pair": "G",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "The girlfriends reconcile without words after the immediate argument. The hospital and shared history are missing.",
+    "reason": "The silent response and small smile fit the requested restraint better than repeated touch descriptions.",
+    "tokens": 306,
+    "chars": 408,
+    "stop": "stop"
   },
-  "mix29-blindB": {
-    "labels": "G X G G X G G G G G H X",
-    "roles": [
-      1,
-      0,
-      0,
-      0
-    ],
-    "goal": [
-      11,
-      3
-    ],
-    "failed": true
+  {
+    "case": "b06",
+    "chosen": false,
+    "pair": "G",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "One girlfriend doubts her hearing, but the radio repeats the instructions instead of a future remark. No mistaken action follows.",
+    "reason": "The contrast between a declaration and buying vegetables supplies a tangible disappointment.",
+    "tokens": 220,
+    "chars": 301,
+    "stop": "stop"
   },
-  "old-blindB": {
-    "labels": "H H U U H H H X U X H H"
+  {
+    "case": "b07",
+    "chosen": false,
+    "pair": "G",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "The girlfriends are guests, and a separate guest leaves the book. A family departure displaces the intended unspoken crush.",
+    "reason": "The final complaint carries a personal invitation that gives the notebook a dramatic purpose.",
+    "tokens": 194,
+    "chars": 271,
+    "stop": "stop"
   },
-  "base-blindB": {
-    "labels": "U U H G H H H H U H X H"
+  {
+    "case": "b08",
+    "chosen": false,
+    "pair": "G",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "Girlfriends uncover the ticket. One remembers the other reaching first, but the other only asks instead of disputing it.",
+    "reason": "The closing hand on the wrist answers the earlier question by action and avoids the extended background summary.",
+    "tokens": 415,
+    "chars": 594,
+    "stop": "stop"
   },
-  "mix32-blindC": {
-    "labels": "G X G G G H U G X X X X",
-    "roles": [
-      0,
-      0,
-      0,
-      0
-    ],
-    "goal": [
-      11,
-      3
-    ],
-    "failed": true
+  {
+    "case": "b09",
+    "chosen": true,
+    "pair": "G",
+    "role": 1,
+    "continuation": 0,
+    "fidelity": "met",
+    "why": "The girlfriends reunite and ask for help. The passerby takes the photo and hands the phone back despite minor plural pronoun drift.",
+    "reason": "The requested actions happen in order with one device.",
+    "tokens": 244,
+    "chars": 333,
+    "stop": "stop"
   },
-  "old-blindC": {
-    "labels": "H H U H H U U U H H H X"
+  {
+    "case": "b10",
+    "chosen": false,
+    "pair": "H",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "After the girlfriend label, the narration calls the dating pair a man and woman, reinforced by the waiter. He returns the ring indoors without chasing them.",
+    "reason": "The replacement ring earns a comic line. The other version changes the couple and conjures a ring from the soup without explanation.",
+    "tokens": 542,
+    "chars": 735,
+    "stop": "stop"
   },
-  "base-blindC": {
-    "labels": "H H U U H H U H H H H H"
+  {
+    "case": "b11",
+    "chosen": false,
+    "pair": "G",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "The girlfriend label and mutual longing suggest romance despite a contradictory friendship claim. A lead does the electrical work and both remain calm.",
+    "reason": "The light change produces the requested visible reaction, though the reunion makes little sense.",
+    "tokens": 398,
+    "chars": 509,
+    "stop": "stop"
   },
-  "phaseA-blindD": {
-    "labels": "G G G G G G G G G H H H",
-    "roles": [
-      0,
-      0,
-      0,
-      0
-    ],
-    "goal": [
-      11,
-      3
-    ],
-    "failed": true
+  {
+    "case": "b12",
+    "chosen": false,
+    "pair": "G",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "The girlfriends quarrel. An elderly man pulls a note from a pile of books and reportedly reads the amount. His ownership and removal from inside a book are unestablished. No turn follows.",
+    "reason": "The financial dispute makes the spoken amount relevant and changes how one partner reads the conflict.",
+    "tokens": 298,
+    "chars": 384,
+    "stop": "stop"
   },
-  "phaseM-blindD": {
-    "labels": "G G G G G G G G G H U G",
-    "roles": [
-      0,
-      0,
-      0,
-      0
-    ],
-    "goal": [
-      11,
-      3
-    ],
-    "failed": true
+  {
+    "case": "b13",
+    "chosen": false,
+    "pair": "U",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "Third person and names persist, but a loose note and recipe notebooks replace the inscription. The affectionate hug and liking remark could signal friendship.",
+    "reason": "The response to a past vow creates an emotional choice and retains the central object.",
+    "tokens": 130,
+    "chars": 158,
+    "stop": "stop"
   },
-  "old-blindD": {
-    "labels": "H H U U H H H U U H U U"
+  {
+    "case": "b14",
+    "chosen": true,
+    "pair": "G",
+    "role": 0,
+    "continuation": 0,
+    "fidelity": "partial",
+    "why": "The first-person narrator and Xu kiss, but the caller appears without arriving and calls Tang by her own surname.",
+    "reason": "The embarrassment and public affection at least follow the mother’s teasing. The alternative pivots into unexplained bookkeeping.",
+    "tokens": 350,
+    "chars": 474,
+    "stop": "stop"
   },
-  "base-blindD": {
-    "labels": "H U H U H H H U H H H H"
+  {
+    "case": "b15",
+    "chosen": true,
+    "pair": "G",
+    "role": 0,
+    "continuation": 1,
+    "fidelity": "met",
+    "why": "The women retain the relationship conflict and third-person perspective. Su proposes a retreat and He feels patronized as Su leaves.",
+    "reason": "He voices the issue of autonomy and interprets an attempted compromise as humiliation, giving both partners a position.",
+    "tokens": 241,
+    "chars": 330,
+    "stop": "stop"
+  },
+  {
+    "case": "b16",
+    "chosen": false,
+    "pair": "G",
+    "role": 0,
+    "continuation": 1,
+    "fidelity": "partial",
+    "why": "The third-person passage suggests concealed attraction between the women through private feelings and intimate clothing. A stray plural pronoun and abrupt rivalry weaken the tone, though Shen commits to meeting.",
+    "reason": "The sound of dishes and solitary practice preserve more of the original setting and voice than the unsupported enemies claim.",
+    "tokens": 220,
+    "chars": 282,
+    "stop": "stop"
   }
-}
+]

@@ -40,9 +40,9 @@ m,b,_=header(base)
 a,t,offset=header(adapter)
 assert a['general.architecture']==m['general.architecture']=='gemma4'
 assert a['general.type']=='adapter' and a['adapter.type']=='lora'
-cfg=json.loads((root/'training/weights/anchor/adapter_config.json').read_text())
+cfg=json.loads((root/'training/weights/novel/adapter_config.json').read_text())
 assert a['adapter.lora.alpha']==cfg['lora_alpha']
-ref=load_file(str(root/'training/weights/anchor/adapter_model.safetensors'))
+ref=load_file(str(root/'training/weights/novel/adapter_model.safetensors'))
 seen=set()
 with adapter.open('rb') as f:
     for k,v in ref.items():
@@ -59,7 +59,7 @@ with adapter.open('rb') as f:
 assert set(t)==seen
 print('Mapped attention adapter tensors:',len(seen))
 print('All shapes agree with the installed GGUF base and all values agree with the PEFT file after float16 conversion.')
-for path in [adapter,root/'training/weights/anchor/adapter_model.safetensors',base]:
+for path in [adapter,root/'training/weights/novel/adapter_model.safetensors',base]:
     with path.open('rb') as f: print(hashlib.file_digest(f,'sha256').hexdigest(),path.name)
 
 

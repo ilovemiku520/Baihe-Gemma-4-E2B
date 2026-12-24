@@ -14,3 +14,8 @@ tmp/
 training/scores/
 training/lab/roles31.gguf
 training/weights/replay/
+
+# Locally supplied prose and run state
+training/*.jsonl
+training/weights/replay*/
+examples/
