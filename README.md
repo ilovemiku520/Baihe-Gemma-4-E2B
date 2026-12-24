@@ -4,7 +4,7 @@
 
 Baihe writes short romance scenes in Simplified Chinese. It tends to choose two women as the romantic leads when the brief leaves their genders open. It can still turn a male supporting character into a love interest.
 
-> 发邮箱请求获取黄色加强版，邮箱地址见主页
+> 发邮箱申请获取写皇文的加强版模型，邮箱地址见主页，对技术感兴趣可申请加纸飞机交流群，订阅我的频道。
 
 [Download the Windows package](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/releases/download/v0.2.0/Baihe-v0.2.0.zip) · [Read all twelve test stories](RESULTS.md) · [Hugging Face](https://huggingface.co/hatsunemiku520/Baihe-Gemma-4-E2B)
 
