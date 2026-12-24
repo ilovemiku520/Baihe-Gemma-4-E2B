@@ -1,7 +1,5 @@
 # Baihe · 本地写百合小说的模型 · 基础版
 
-> 发邮箱申请获取写皇文的加强版模型，邮箱地址见主页，对技术感兴趣的同道中人可申请加纸飞机交流群，订阅我的频道。
-
 **v0.3.0 · Chinese GL fiction · Gemma 4 E2B IT · Experimental**
 
 Baihe writes and continues short romance scenes in Simplified Chinese. This release adds a new attention adapter trained on fiction and updates the settings for new scenes. It runs locally on Windows x64 after setup.
