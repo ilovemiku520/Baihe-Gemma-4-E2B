@@ -1,4 +1,4 @@
-# Baihe · 百合小说 · 基础版
+# Baihe · 本地写百合小说的模型 · 基础版
 
 **v0.2.0 · Chinese GL fiction · Gemma 4 E2B IT · Experimental**
 
