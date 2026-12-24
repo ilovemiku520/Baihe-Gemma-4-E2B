@@ -6,9 +6,11 @@
 
 > **18+**　本版含可选的成人词汇增强和成人测试文本，仅供成年人使用。只适用于虚构、成年且自愿的角色。请在分享生成结果前自行检查。
 
-[下载 Baihe-v0.4.0.zip](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/releases/download/v0.4.0/Baihe-v0.4.0.zip) · [应用源码](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/tree/v0.4.0/Baihe-Direct) · [测试说明](DIRECT-TESTS.md) · [艾拉拉与玛雅 · 中英文测试原文（18+）](Elara-v0.4.0.md) · [Hugging Face](https://huggingface.co/hatsunemiku520/Baihe-Gemma-4-E2B)
+[下载 Baihe-v0.4.0.zip](https://huggingface.co/hatsunemiku520/Baihe-Gemma-4-E2B/resolve/eb25878a69f3d64ec781dab164387c54283380be/Baihe-v0.4.0.zip) · [GitHub 源码与权重 ZIP](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/archive/refs/tags/v0.4.0.zip) · [应用源码](https://github.com/ilovemiku520/Baihe-Gemma-4-E2B/tree/v0.4.0/Baihe-Direct) · [测试说明](DIRECT-TESTS.md) · [艾拉拉与玛雅 · 中英文测试原文（18+）](Elara-v0.4.0.md) · [Hugging Face](https://huggingface.co/hatsunemiku520/Baihe-Gemma-4-E2B)
 
 ## 第一次使用
+
+只用 GitHub 下载时，解压源码包后进入其中的 **Baihe-Direct** 子目录。根目录中的启动器属于旧版。
 
 1. 准备 Windows 64 位 Python 3.11 或更新版本，包含 pip 和 Tcl/Tk。建议至少 12 GB 内存，独立安装预留 15 GB 磁盘空间。
 2. 解压完整 ZIP，进入 `Baihe-Direct` 文件夹，双击 **首次安装.bat**。首次安装会按需下载公开基模、llama.cpp b13656 与依赖，并在本机校验文件。
