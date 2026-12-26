@@ -54,3 +54,9 @@
 ```text
 2de286bae43a0ed2d4b5e90012a23f1ac848a5d065c664a54e3542cdf32034b7
 ```
+
+## 许可范围
+
+[MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 仅适用于作者有权许可的原创代码、文档、评测提示，以及适配器和权重补丁中的原创部分。
+
+Gemma 基模和 Unsloth 量化版中的上游内容保留 [Apache 2.0 许可](model/Apache-2.0.txt)。[第三方运行库](Baihe-Direct/licenses/) 各自的许可、训练原文及其片段的权利均不受影响。[历史数据说明](https://huggingface.co/hatsunemiku520/Baihe-Gemma-4-E2B/blob/main/Data.md) 中列出的 LightNovel-SFT 节选、改编材料及相关数据贡献继续适用 CC BY-SA 3.0。
